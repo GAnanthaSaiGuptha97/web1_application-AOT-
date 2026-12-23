@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Classified Archives — Restricted historical documents, military intelligence reports, Titan research notes, and basement revelations." />
+  <title>Classified Archives — BEYOND THE WALLS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/archives.css" />
+  <link rel="icon" type="image/svg+xml" href="images/insignias/wings-of-freedom.svg" />
+</head>
+<body class="is-entered">
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette-frame" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header is-scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Beyond the Walls Home">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="24" height="28" class="brand-emblem" />
+        <span class="brand-text">BEYOND THE WALLS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="history.html" class="nav-link">HISTORY</a></li>
+          <li><a href="walls.html" class="nav-link">WALLS</a></li>
+          <li><a href="titans.html" class="nav-link">TITANS</a></li>
+          <li><a href="index.html#characters" class="nav-link">CHARACTERS</a></li>
+          <li><a href="index.html#military" class="nav-link">MILITARY</a></li>
+          <li><a href="archives.html" class="nav-link is-active" aria-current="page">ARCHIVES</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="mobile-index">01</span>HOME</a></li>
+      <li><a href="history.html" class="mobile-nav-link"><span class="mobile-index">02</span>HISTORY</a></li>
+      <li><a href="walls.html" class="mobile-nav-link"><span class="mobile-index">03</span>WALLS</a></li>
+      <li><a href="titans.html" class="mobile-nav-link"><span class="mobile-index">04</span>TITANS</a></li>
+      <li><a href="index.html#characters" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
+      <li><a href="index.html#military" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
+      <li><a href="archives.html" class="mobile-nav-link"><span class="mobile-index">07</span>ARCHIVES</a></li>
+    </ul>
+    <p class="mobile-nav-footer">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+  </nav>
+
+  <main id="main-content" class="page-fade-in">
+    <!-- Hero Banner -->
+    <section class="archive-hero" aria-labelledby="archives-page-title">
+      <div class="archive-hero-media" data-parallax="0.16">
+        <img
+          src="images/backgrounds/wall-sina.jpg"
+          alt="Monumental inner citadel walls and stone spires shrouded in dark clouds and pale gold shafts guarding suppressed archives"
+          class="archive-hero-img ken-burns-slow"
+        />
+      </div>
+      <div class="archive-hero-overlay" aria-hidden="true"></div>
+
+      <div class="container archive-hero-inner">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="index.html">ARCHIVE HOME</a>
+          <span class="breadcrumb-sep">/</span>
+          <span>RESTRICTED VAULT</span>
+        </nav>
+        <p class="section-eyebrow">MILITARY VAULT // INTERIOR REPOSITORY</p>
+        <h1 id="archives-page-title" class="archive-hero-title">
+          RESTRICTED HISTORICAL<br />DOCUMENTS
+        </h1>
+        <p class="archive-hero-sub">
+          Recovered intelligence dispatches, censored royal ledgers, field research notes, and sealed basement folios preserved in static form. Hover any file or open a dossier to inspect redacted passages.
+        </p>
+        <div class="archive-hero-meta">
+          <span>DOCUMENTS INDEXED: <strong>8 STATIC FOLIOS</strong></span>
+          <span>ENCRYPTION: <strong class="status-red">NONE (STORYTELLING PRESENTATION)</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="notice-strip">
+      <div class="container notice-strip-inner">
+        <span class="notice-strip-alert">
+          <span class="notice-dot" aria-hidden="true"></span>
+          ARCHIVE VAULT PRESENTATION &mdash; NO LOGIN OR RESTRICTED SERVER REQUIRED
+        </span>
+        <span class="notice-strip-note">Stamps, serial codes, and blackout redactions are fictional archival elements for visual immersion.</span>
+      </div>
+    </div>
+
+    <!-- Document Vault -->
+    <section class="vault-section" aria-label="Classified Document Repository">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-group" data-filter-group data-filter-target=".doc-card" role="group" aria-label="Filter Archive Divisions">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">ALL FOLIOS (8)</button>
+            <button type="button" class="filter-btn" data-filter="intelligence" aria-pressed="false">MILITARY &amp; REPORTS</button>
+            <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">TITAN RESEARCH</button>
+            <button type="button" class="filter-btn" data-filter="basement" aria-pressed="false">BASEMENT &amp; OUTSIDE</button>
+          </div>
+          <span style="font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.2em; color: var(--text-muted);">
+            CLICK &ldquo;OPEN FOLIO&rdquo; TO EXAMINE
+          </span>
+        </div>
+
+        <div class="vault-grid">
+          <!-- DOC 01 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="intelligence"
+            data-id="ARC-743-01"
+            data-stamp="EYES ONLY"
+            data-division="Historical Document"
+            data-date="YEAR 743 (COPIED)"
+            data-title="Edict of the First Wall Sealing"
+            data-context="Royal succession record preserved outside standard public sermons of the Wall Cult.">
+            <div>
+              <span class="doc-stamp">EYES ONLY</span>
+              <p class="doc-id">DOC ID: ARC-743-01</p>
+              <p class="doc-category">Historical Document &bull; Status: Restricted</p>
+              <h2 class="doc-title">Edict of the First Wall Sealing</h2>
+              <p class="doc-desc">
+                Transcript detailing the relocation of the royal line and the prohibition of any text describing <span class="redacted">oceans, salt plains, or nations beyond the sea</span>.
+              </p>
+              <p class="doc-context">Context: Establishes the legal basis for Interior Police censorship across Wall Sina.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--extreme">CLASS: RESTRICTED</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>By royal decree issued in the founding year of the Walls, all cartographers, scholars, and merchants retaining pre-exile charts are required to surrender their volumes to the Ministry of the Interior before winter solstice.</p>
+              <p>Any reference to <span class="redacted">the continent of Marley, Eldian territories, or the Great Titan War</span> shall be struck from civic instruction. Citizens born inside Maria, Rose, and Sina must recognize no horizon beyond the fifty-meter stone perimeter.</p>
+              <p>Archivist Note: Margin handwriting in faded iron-gall ink warns that &ldquo;the stones themselves are not solid masonry &mdash; they are <span class="redacted">sleeping giants bound by the King&rsquo;s command</span>.&rdquo;</p>
+            </template>
+          </article>
+
+          <!-- DOC 02 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="intelligence"
+            data-id="MIL-845-04"
+            data-stamp="CLASSIFIED"
+            data-division="Classified Report"
+            data-date="YEAR 845, MONTH 10"
+            data-title="Shiganshina Breach Dispatch"
+            data-context="Emergency field telegram relayed from the southern outpost before communications failed.">
+            <div>
+              <span class="doc-stamp">CLASSIFIED</span>
+              <p class="doc-id">DOC ID: MIL-845-04</p>
+              <p class="doc-category">Classified Report &bull; Status: Sealed</p>
+              <h2 class="doc-title">Shiganshina Breach Dispatch</h2>
+              <p class="doc-desc">
+                Eyewitness Garrison log recording sudden lightning, an anomalous <span class="redacted">sixty-meter skinless figure</span>, and the collapse of Wall Maria&rsquo;s inner gate.
+              </p>
+              <p class="doc-context">Context: Final authenticated dispatch before evacuation shifted all refugees to Wall Rose.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--extreme">CLASS: SEALED</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Station Log 14:22 &mdash; Clear sky over Shiganshina District suddenly split by a pale flash without accompanying storm clouds. Seconds later, a humanoid silhouette taller than the southern wall stood above the outer gate and vanished in scalding steam.</p>
+              <p>Inner Gate Report: At 14:58, a second anomalous Titan encased in pale plates charged directly through the reinforced inner gate despite sustained cannon fire. Both subjects exhibited signs of <span class="redacted">deliberate tactical intelligence</span>.</p>
+              <p>Casualty Estimate: Initial evacuation vessels overwhelmed. Central command subsequently authorized the Year 846 reclamation push, officially recorded as a military campaign while quietly reducing <span class="redacted">excess refugee food demand by ~250,000 citizens</span>.</p>
+            </template>
+          </article>
+
+          <!-- DOC 03 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="research"
+            data-id="RES-849-12"
+            data-stamp="DECLASSIFIED"
+            data-division="Titan Research Report"
+            data-date="YEAR 849"
+            data-title="Field Notes: Ilse Langnar&rsquo;s Journal"
+            data-context="Recovered during the 49th Exterior Scouting Mission inside a hollow forest tree.">
+            <div>
+              <span class="doc-stamp doc-stamp--gold">DECLASSIFIED</span>
+              <p class="doc-id">DOC ID: RES-849-12</p>
+              <p class="doc-category">Titan Research Report &bull; Status: Declassified</p>
+              <h2 class="doc-title">Field Notes: Ilse Langnar&rsquo;s Journal</h2>
+              <p class="doc-desc">
+                Handwritten record of a 6-meter Abnormal Titan that knelt and spoke recognizable phrases including <span class="redacted">&ldquo;People of Ymir&rdquo;</span>.
+              </p>
+              <p class="doc-context">Context: First tangible evidence submitted to Survey Corps command proving Titans possess linguistic memory.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--green">CLASS: DECLASSIFIED</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Recovered Leather Notebook &mdash; Written by Survey Corps recruit Ilse Langnar following the loss of her horse and squad during the 34th Exterior Expedition.</p>
+              <p>Excerpt: &ldquo;It did not attack right away. It looked directly at me, bowed its head deeply, and spoke: <span class="redacted">&lsquo;Lady Ymir&hellip; People of Ymir&hellip; Well met.&rsquo;</span> When I demanded answers, it tore at its own face before lunging.&rdquo;</p>
+              <p>Squad Leader Hange Zo&euml; Addendum: Compare this specimen with physiological weight anomalies recorded in captured subjects Sawney and Beane. Titans cannot be simple beasts.</p>
+            </template>
+          </article>
+
+          <!-- DOC 04 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="intelligence"
+            data-id="INT-850-09"
+            data-stamp="TOP SECRET"
+            data-division="Military Intelligence Record"
+            data-date="YEAR 850"
+            data-title="Stohess Incident &amp; Wall Fracture"
+            data-context="Restricted Military Police observation filed after the capture of the Female Titan.">
+            <div>
+              <span class="doc-stamp">TOP SECRET</span>
+              <p class="doc-id">DOC ID: INT-850-09</p>
+              <p class="doc-category">Military Intelligence &bull; Status: Suppressed</p>
+              <h2 class="doc-title">Stohess Incident &amp; Wall Fracture</h2>
+              <p class="doc-desc">
+                Witness memorandum documenting a massive living face revealed beneath chipped outer mortar of Wall Sina, immediately veiled at <span class="redacted">Pastor Nick&rsquo;s urgent demand</span>.
+              </p>
+              <p class="doc-context">Context: Confirmed the Wall Cult held critical structural knowledge withheld from the military.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--critical">CLASS: TOP SECRET</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Incident Summary: During the containment operation against Annie Leonhart in Stohess District, a section of Wall Sina&rsquo;s outer facing crumbled under impact.</p>
+              <p>Visual Observation: Behind the stone veneer sat the massive, living face of a Colossal Titan staring outward. A senior member of the Order of the Walls intervened immediately, ordering soldiers to <span class="redacted">shield the fissure from direct sunlight at all costs</span>.</p>
+              <p>Follow-Up Directive: Survey Corps leadership ordered complete secrecy until further structural samples could be cross-referenced against Annie Leonhart&rsquo;s crystalline cocoon.</p>
+            </template>
+          </article>
+
+          <!-- DOC 05 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="research"
+            data-id="RES-850-19"
+            data-stamp="CLASSIFIED"
+            data-division="Titan Research Report"
+            data-date="YEAR 850"
+            data-title="Thermal &amp; Regeneration Analysis"
+            data-context="Experimental logs drafted during Hange Zo&euml;&rsquo;s captivity studies of pure Titan specimens.">
+            <div>
+              <span class="doc-stamp">CLASSIFIED</span>
+              <p class="doc-id">DOC ID: RES-850-19</p>
+              <p class="doc-category">Titan Research Report &bull; Status: Restricted</p>
+              <h2 class="doc-title">Thermal &amp; Regeneration Analysis</h2>
+              <p class="doc-desc">
+                Measurements proving severed Titan limbs possess <span class="redacted">impossibly low mass</span> and vaporize rapidly once separated from the host body.
+              </p>
+              <p class="doc-context">Context: Established standard Survey Corps protocols regarding daylight dependency and nape depth.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--high">CLASS: RESTRICTED</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Laboratory Observation: Two captured Pure Titans (codenamed Sawney and Beane) demonstrated drastically reduced activity approximately one to three hours after sunset depending on individual metabolism.</p>
+              <p>Mass Anomaly: Kicking a severed Titan head reveals density far lighter than human flesh or bone, yet intact Titans smash stone masonry effortlessly. Current hypothesis suggests matter appears instantaneously from an <span class="redacted">unobserved extradimensional source</span>.</p>
+              <p>Security Warning: Both subjects were sabotaged using vertical maneuvering gear inside the holding plaza. Inquiry points toward infiltrators operating within the 104th Cadet Corps.</p>
+            </template>
+          </article>
+
+          <!-- DOC 06 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="basement"
+            data-id="BAS-850-01"
+            data-stamp="SEALED"
+            data-division="Basement Revelation"
+            data-date="YEAR 850, SHIGANSHINA"
+            data-title="Recovered Photograph Plate I"
+            data-context="Found inside the locked desk drawer of Dr. Grisha Yeager&rsquo;s basement study.">
+            <div>
+              <span class="doc-stamp">SEALED</span>
+              <p class="doc-id">DOC ID: BAS-850-01</p>
+              <p class="doc-category">Basement Revelation &bull; Status: Vaulted</p>
+              <h2 class="doc-title">Recovered Photograph Plate I</h2>
+              <p class="doc-desc">
+                A chemically fixed portrait produced by technology far beyond Paradis, bearing an inscription declaring <span class="redacted">&ldquo;Humanity has not perished.&rdquo;</span>
+              </p>
+              <p class="doc-context">Context: Shattered a century of royal doctrine in a single frame.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--critical">CLASS: VAULTED</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Item Description: A rectangular paper artifact depicting a man, a woman, and a young child standing before ornate urban architecture. No painter&rsquo;s brushstroke exists; the image appears to capture reflected light mechanically.</p>
+              <p>Reverse Inscription: &ldquo;This is not an illustration. It is a photograph. Beyond the Walls, <span class="redacted">humanity thrives in refined luxury</span>. Humanity has not perished.&rdquo;</p>
+              <p>Archivist Annotation: Authenticated alongside three leather-bound journals hidden beneath a false drawer bottom inside the Yeager residence.</p>
+            </template>
+          </article>
+
+          <!-- DOC 07 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="basement"
+            data-id="BAS-850-02"
+            data-stamp="EYES ONLY"
+            data-division="Basement Revelation"
+            data-date="YEAR 850, SHIGANSHINA"
+            data-title="Grisha Yeager&rsquo;s Journal Summary"
+            data-context="Abridged archival catalog of the three notebooks documenting life inside Liberio.">
+            <div>
+              <span class="doc-stamp">EYES ONLY</span>
+              <p class="doc-id">DOC ID: BAS-850-02</p>
+              <p class="doc-category">Basement Revelation &bull; Status: Critical</p>
+              <h2 class="doc-title">Grisha Yeager&rsquo;s Journal Summary</h2>
+              <p class="doc-desc">
+                Personal testimony describing the <span class="redacted">Liberio internment zone</span>, the nation of Marley, and the origin of the Titans exiled to Paradis.
+              </p>
+              <p class="doc-context">Context: Connected the Attack Titan directly to the Eldian Restorationist movement.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--extreme">CLASS: EYES ONLY</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Volume Overview: The first notebook recounts Dr. Grisha Yeager&rsquo;s childhood beyond the ocean inside a walled internment district governed by Marleyan authorities, where Eldians are required to wear armbands marking them as Subjects of Ymir.</p>
+              <p>Key Disclosure: Every Pure Titan roaming Paradis was originally a political dissident or prisoner injected with spinal fluid at the island&rsquo;s southern shore wall &mdash; sentenced to wander endlessly as <span class="redacted">&ldquo;Paradise&rdquo; exile punishment</span>.</p>
+              <p>Final Note: The Attack Titan was passed to Grisha atop that coastal dock by a deep-cover Marleyan officer known as <span class="redacted">Eren Kruger (&ldquo;The Owl&rdquo;)</span>, with instructions to recover the Founding Titan.</p>
+            </template>
+          </article>
+
+          <!-- DOC 08 -->
+          <article class="doc-card reveal-on-scroll"
+            data-category="basement"
+            data-id="EXT-850-03"
+            data-stamp="TOP SECRET"
+            data-division="World Beyond the Walls"
+            data-date="YEAR 850, EXPEDITION"
+            data-title="Survey Report: The Endless Ocean"
+            data-context="Briefing prepared following the Survey Corps&rsquo; historic arrival at Paradis&rsquo;s southern coast.">
+            <div>
+              <span class="doc-stamp doc-stamp--gold">TOP SECRET</span>
+              <p class="doc-id">DOC ID: EXT-850-03</p>
+              <p class="doc-category">World Beyond the Walls &bull; Status: Active</p>
+              <h2 class="doc-title">Survey Report: The Endless Ocean</h2>
+              <p class="doc-desc">
+                Confirming Armin Arlert&rsquo;s grandfather&rsquo;s forbidden book: a vast body of <span class="redacted">bitter salt water stretching past the horizon</span>, with enemy nations lying beyond.
+              </p>
+              <p class="doc-context">Context: Marked the symbolic end of humanity&rsquo;s isolation and the dawn of an uncertain global conflict.</p>
+            </div>
+            <div class="doc-footer">
+              <span class="class-tag class-tag--gold">CLASS: ACTIVE RECORD</span>
+              <button type="button" class="btn btn-ghost" data-open-doc style="padding: 0.65rem 1.2rem;"><span class="btn-label">OPEN FOLIO</span></button>
+            </div>
+            <template class="doc-full-content">
+              <p>Geographical Confirmation: Riding south past the abandoned harbor dock where Titans were once unleashed, the remaining Survey Corps reached white sands beside an immense moving ocean devoid of visible opposite shore.</p>
+              <p>Strategic Reality: The Titans did not represent humanity&rsquo;s extinction &mdash; they represented a barrier holding Paradis apart from <span class="redacted">global warfare, industrial fleets, and Marleyan resentment</span>.</p>
+              <p>Closing Entry: Standing ankle-deep in salt water, the Corps confronted the haunting question left echoing across the waves: &ldquo;If we defeat our enemies over there&hellip; will we finally be free?&rdquo;</p>
+            </template>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-archive-band">
+      <div class="container">
+        <p class="section-eyebrow">RETURN TO THE INDEX</p>
+        <h2 class="next-archive-title">EXPLORE OTHER ARCHIVES</h2>
+        <div class="next-archive-actions">
+          <a href="history.html" class="btn btn-ghost"><span class="btn-label">HISTORY OF HUMANITY</span></a>
+          <a href="walls.html" class="btn btn-ghost"><span class="btn-label">THE THREE WALLS</span></a>
+          <a href="titans.html" class="btn btn-primary"><span class="btn-label">TITAN RESEARCH DATABASE</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cinematic Document Opening Folio Modal -->
+  <div id="folio-modal" class="folio-modal" role="dialog" aria-modal="true" aria-labelledby="folio-title" hidden>
+    <div class="folio-backdrop" data-close-folio></div>
+    <article class="folio-panel">
+      <button type="button" class="folio-close" aria-label="Close Classified Folio" data-close-folio>&times;</button>
+      <header class="folio-header">
+        <span id="folio-stamp" class="folio-stamp">CLASSIFIED</span>
+        <h2 id="folio-title" class="folio-title">DOCUMENT TITLE</h2>
+        <div class="folio-meta">
+          <span id="folio-id">DOC ID: ---</span>
+          <span id="folio-cat">DIVISION: ---</span>
+          <span id="folio-date">FILED: ---</span>
+        </div>
+      </header>
+
+      <div id="folio-body" class="folio-body"></div>
+
+      <p id="folio-context" class="folio-context"></p>
+
+      <footer class="folio-actions">
+        <button id="folio-redact-btn" type="button" class="btn btn-primary">
+          <span class="btn-label">DECLASSIFY REDACTIONS</span>
+        </button>
+        <button type="button" class="btn btn-ghost" data-close-folio>
+          <span class="btn-label">CLOSE FOLIO</span>
+        </button>
+      </footer>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="28" height="33" class="footer-emblem" />
+        <div>
+          <p class="footer-title">BEYOND THE WALLS</p>
+          <p class="footer-tagline">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">HOME</a>
+        <a href="history.html">HISTORY</a>
+        <a href="walls.html">WALLS</a>
+        <a href="titans.html">TITANS</a>
+        <a href="index.html#characters">CHARACTERS</a>
+        <a href="index.html#military">MILITARY</a>
+        <a href="archives.html">ARCHIVES</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>WEB 1.0 STATIC ARCHIVE &bull; PHASE II RESTRICTED VAULT</p>
+        <p>A fictional tribute inspired by Attack on Titan (Shingeki no Kyojin).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/archives.js" defer></script>
+</body>
+</html>

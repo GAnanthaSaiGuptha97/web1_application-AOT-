@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">Concentric Schematic Map of the Three Walls</title>
+  <desc id="mapDesc">An archival tactical drafting schematic showing the concentric layout of Wall Maria (480 km radius), Wall Rose (380 km radius), and Wall Sina (250 km radius) with major outer districts including Shiganshina, Trost, and Stohess.</desc>
+  <defs>
+    <radialGradient id="mapGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#1E2025" />
+      <stop offset="70%" stop-color="#101216" />
+      <stop offset="100%" stop-color="#090A0D" />
+    </radialGradient>
+    <pattern id="gridPat" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#B49A69" stroke-width="0.35" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Background Drafting Plate -->
+  <rect width="680" height="680" fill="url(#mapGlow)" />
+  <rect width="680" height="680" fill="url(#gridPat)" />
+  <rect x="18" y="18" width="644" height="644" fill="none" stroke="#B49A69" stroke-width="0.9" opacity="0.45" />
+  <rect x="24" y="24" width="632" height="632" fill="none" stroke="#E5E0D5" stroke-width="0.4" opacity="0.16" />
+
+  <!-- Crosshair Axis -->
+  <line x1="340" y1="36" x2="340" y2="644" stroke="#B49A69" stroke-width="0.55" stroke-dasharray="5 6" opacity="0.32" />
+  <line x1="36" y1="340" x2="644" y2="340" stroke="#B49A69" stroke-width="0.55" stroke-dasharray="5 6" opacity="0.32" />
+
+  <!-- Header Coordinates -->
+  <text x="40" y="48" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="9.5" letter-spacing="2.8" opacity="0.82">PARADIS INTERIOR SURVEY // REF. 845-M</text>
+  <text x="640" y="48" text-anchor="end" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="2.2">SCALE: SCHEMATIC</text>
+
+  <!-- Outer Cardinal Compass Marks -->
+  <text x="340" y="68" text-anchor="middle" fill="#B49A69" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="2">N</text>
+  <text x="340" y="622" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">S</text>
+  <text x="626" y="344" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">E</text>
+  <text x="54" y="344" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">W</text>
+
+  <!-- WALL MARIA (Outermost Ring: R = 240) -->
+  <g class="schematic-ring-group" data-ring="maria">
+    <circle cx="340" cy="340" r="240" fill="rgba(158, 27, 34, 0.05)" stroke="#9E1B22" stroke-width="3" />
+    <circle cx="340" cy="340" r="233" fill="none" stroke="#9E1B22" stroke-width="0.6" stroke-dasharray="4 5" opacity="0.6" />
+    <!-- Outer Lure Districts -->
+    <circle cx="340" cy="580" r="18" fill="#151719" stroke="#D9464E" stroke-width="2" />
+    <text x="340" y="553" text-anchor="middle" fill="#E3A0A3" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1.8">SHIGANSHINA (BREACHED 845)</text>
+    <circle cx="340" cy="100" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
+    <circle cx="100" cy="340" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
+    <circle cx="580" cy="340" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
+    <text x="340" y="138" text-anchor="middle" fill="#E5E0D5" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="3.5">WALL MARIA</text>
+    <text x="340" y="153" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8.5" letter-spacing="2">RADIUS ~480 KM</text>
+  </g>
+
+  <!-- WALL ROSE (Middle Ring: R = 172) -->
+  <g class="schematic-ring-group" data-ring="rose">
+    <circle cx="340" cy="340" r="172" fill="rgba(52, 60, 50, 0.14)" stroke="#8CA288" stroke-width="2.6" />
+    <circle cx="340" cy="340" r="165" fill="none" stroke="#8CA288" stroke-width="0.55" stroke-dasharray="3 5" opacity="0.55" />
+    <!-- Outer Lure Districts -->
+    <circle cx="340" cy="512" r="14" fill="#151719" stroke="#8CA288" stroke-width="1.6" />
+    <text x="340" y="489" text-anchor="middle" fill="#CBD5C9" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1.8">TROST DISTRICT</text>
+    <circle cx="340" cy="168" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
+    <circle cx="168" cy="340" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
+    <circle cx="512" cy="340" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
+    <text x="340" y="210" text-anchor="middle" fill="#E5E0D5" font-family="Cinzel, Georgia, serif" font-size="12.5" letter-spacing="3">WALL ROSE</text>
+    <text x="340" y="224" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="2">RADIUS ~380 KM</text>
+  </g>
+
+  <!-- WALL SINA (Innermost Ring: R = 104) -->
+  <g class="schematic-ring-group" data-ring="sina">
+    <circle cx="340" cy="340" r="104" fill="rgba(180, 154, 105, 0.12)" stroke="#B49A69" stroke-width="2.6" />
+    <circle cx="340" cy="340" r="97" fill="none" stroke="#B49A69" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.65" />
+    <circle cx="444" cy="340" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.5" />
+    <text x="444" y="320" text-anchor="middle" fill="#D8C398" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="1.4">STOHESS</text>
+    <circle cx="340" cy="236" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
+    <circle cx="340" cy="444" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
+    <circle cx="236" cy="340" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
+    <text x="340" y="330" text-anchor="middle" fill="#F2ECE0" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="3.5">WALL SINA</text>
+    <text x="340" y="348" text-anchor="middle" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="2">ROYAL CAPITAL: MITRAS</text>
+    <text x="340" y="363" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="7.5" letter-spacing="1.8">RADIUS ~250 KM</text>
+    <circle cx="340" cy="340" r="4" fill="#B49A69" />
+  </g>
+
+  <!-- Footer Drafting Legend -->
+  <text x="40" y="644" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8.2" letter-spacing="1.8">MARIA → ROSE: ~100 KM   •   ROSE → SINA: ~130 KM   •   WALL HEIGHT: ~50 M</text>
+  <text x="640" y="644" text-anchor="end" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="8.2" letter-spacing="1.8">ARCHIVE SCHEMATIC</text>
+</svg>

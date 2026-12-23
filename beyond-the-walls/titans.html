@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Classified Titan Research Database — Archive dossiers covering Pure Titans, Abnormal types, and all Nine Titans." />
+  <title>Classified Titan Research Database — BEYOND THE WALLS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/archives.css" />
+  <link rel="icon" type="image/svg+xml" href="images/insignias/wings-of-freedom.svg" />
+</head>
+<body class="is-entered">
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette-frame" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header is-scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Beyond the Walls Home">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="24" height="28" class="brand-emblem" />
+        <span class="brand-text">BEYOND THE WALLS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="history.html" class="nav-link">HISTORY</a></li>
+          <li><a href="walls.html" class="nav-link">WALLS</a></li>
+          <li><a href="titans.html" class="nav-link is-active" aria-current="page">TITANS</a></li>
+          <li><a href="index.html#characters" class="nav-link">CHARACTERS</a></li>
+          <li><a href="index.html#military" class="nav-link">MILITARY</a></li>
+          <li><a href="archives.html" class="nav-link">ARCHIVES</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="mobile-index">01</span>HOME</a></li>
+      <li><a href="history.html" class="mobile-nav-link"><span class="mobile-index">02</span>HISTORY</a></li>
+      <li><a href="walls.html" class="mobile-nav-link"><span class="mobile-index">03</span>WALLS</a></li>
+      <li><a href="titans.html" class="mobile-nav-link"><span class="mobile-index">04</span>TITANS</a></li>
+      <li><a href="index.html#characters" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
+      <li><a href="index.html#military" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
+      <li><a href="archives.html" class="mobile-nav-link"><span class="mobile-index">07</span>ARCHIVES</a></li>
+    </ul>
+    <p class="mobile-nav-footer">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+  </nav>
+
+  <main id="main-content" class="page-fade-in">
+    <!-- Hero Banner -->
+    <section class="archive-hero" aria-labelledby="titans-page-title">
+      <div class="archive-hero-media" data-parallax="0.16">
+        <img
+          src="images/backgrounds/hero-wall-maria.jpg"
+          alt="Towering shadowed Titan looming above Wall Maria amid storm clouds and crimson haze"
+          class="archive-hero-img ken-burns-slow"
+        />
+      </div>
+      <div class="archive-hero-overlay" aria-hidden="true"></div>
+
+      <div class="container archive-hero-inner">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="index.html">ARCHIVE HOME</a>
+          <span class="breadcrumb-sep">/</span>
+          <span>VOLUME III &mdash; TITAN DATABASE</span>
+        </nav>
+        <p class="section-eyebrow">FIELD TAXONOMY // RESEARCH DIVISION</p>
+        <h1 id="titans-page-title" class="archive-hero-title">
+          CLASSIFIED TITAN<br />RESEARCH DATABASE
+        </h1>
+        <p class="archive-hero-sub">
+          Compiled from Survey Corps field dispatches, recovered royal records, and post-Wall intelligence regarding mindless Titans and the Nine inheritable powers descended from Ymir Fritz.
+        </p>
+        <div class="archive-hero-meta">
+          <span>ENTRIES: <strong>11 DOSSIERS (2 CATEGORIES)</strong></span>
+          <span>CLEARANCE: <strong class="status-red">SURVEY COMMAND ONLY</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Required Warning Banner -->
+    <div class="notice-strip" role="alert">
+      <div class="container notice-strip-inner">
+        <span class="notice-strip-alert">
+          <span class="notice-dot" aria-hidden="true"></span>
+          UNAUTHORIZED ACCESS TO TITAN RESEARCH RECORDS IS PROHIBITED.
+        </span>
+        <span class="notice-strip-note">Threat labels below are fictional archive classifications, not official canon terminology.</span>
+      </div>
+    </div>
+
+    <!-- Filter & Quick Jump Index -->
+    <section class="titan-controls-section" aria-label="Filter and Quick Navigation">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-group" data-filter-group data-filter-target=".titan-profile" role="group" aria-label="Filter Titan Categories">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">ALL RECORDS (11)</button>
+            <button type="button" class="filter-btn" data-filter="standard" aria-pressed="false">PURE &amp; ANOMALOUS (2)</button>
+            <button type="button" class="filter-btn" data-filter="nine" aria-pressed="false">THE NINE TITANS (9)</button>
+          </div>
+          <span style="font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.22em; color: var(--text-muted);">
+            CURSE OF YMIR: 13-YEAR INHERITOR LIMIT
+          </span>
+        </div>
+
+        <nav class="titan-jump-list" aria-label="Quick Jump to Titan Profiles">
+          <a href="#titan-pure">PURE TITANS</a>
+          <a href="#titan-abnormal">ABNORMAL</a>
+          <a href="#titan-founding">FOUNDING</a>
+          <a href="#titan-attack">ATTACK</a>
+          <a href="#titan-colossal">COLOSSAL</a>
+          <a href="#titan-armored">ARMORED</a>
+          <a href="#titan-female">FEMALE</a>
+          <a href="#titan-beast">BEAST</a>
+          <a href="#titan-jaw">JAW</a>
+          <a href="#titan-cart">CART</a>
+          <a href="#titan-warhammer">WAR HAMMER</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- CATEGORY A: PURE TITANS AND ANOMALOUS TYPES -->
+    <section class="titan-category-section" data-section-cat="standard" aria-labelledby="cat-a-heading">
+      <div class="container">
+        <div class="titan-category-header reveal-on-scroll">
+          <div>
+            <p class="section-eyebrow">CATEGORY A // NON-INTELLIGENT SUBJECTS</p>
+            <h2 id="cat-a-heading" class="titan-category-title">PURE TITANS &amp; ANOMALOUS TYPES</h2>
+          </div>
+          <span class="class-tag class-tag--high">FICTIONAL ARCHIVE CLASS: STANDARD&ndash;HIGH</span>
+        </div>
+
+        <!-- Pure Titans -->
+        <article id="titan-pure" class="titan-profile reveal-on-scroll" data-category="standard">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/pure-titan.svg"
+              alt="Towering fog-shrouded humanoid Pure Titan silhouette standing menacingly beyond ruined stone walls"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE T-001</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">Category A &bull; Mindless Variant</span>
+              <span class="class-tag class-tag--high">THREAT LEVEL: HIGH</span>
+            </div>
+            <h3 class="titan-name">PURE TITANS</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Rapid tissue regeneration (unless the 1m &times; 10cm nape weak point is severed), immense physical strength, heat emission, and solar-powered stamina that dims during nightfall.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">Typically 3 to 15 meters tall, disproportionate limbs or torsos, grotesque humanlike features lacking reproductive organs or full digestive systems.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">For a century, humanity believed Pure Titans drove civilization inside the Walls. In truth, they are Subjects of Ymir transformed via Titan spinal fluid, trapped in an endless nightmare until consuming one of the Nine.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Not inheritable; permanently mindless unless consuming a shifter of the Nine.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Abnormal Titans -->
+        <article id="titan-abnormal" class="titan-profile reveal-on-scroll" data-category="standard">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/abnormal-titan.svg"
+              alt="Unpredictable crouched Abnormal Titan lunging through dense dark mist across a desolate forest clearing"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE T-002</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">Category A &bull; Anomalous Behavior</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">ABNORMAL TITANS</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Ignore nearby lone soldiers to sprint directly toward dense population centers, execute erratic leaps, crawl at high speed, or exhibit brief vocalizations and unusual movement patterns.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">Shares the 3&ndash;15 meter range of Pure Titans, though extreme cases such as Rod Reiss&rsquo;s 120-meter crawling Titan far exceed normal limits.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Responsible for disproportionate Survey Corps casualties during expeditions because they break established lure and evasion doctrines.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Non-inheritable anomalous transformation; notably includes Rod Reiss and the &ldquo;Talking Titan&rdquo; encountered by Ilse Langnar.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CATEGORY B: THE NINE TITANS -->
+    <section class="titan-category-section titan-category-section--alt" data-section-cat="nine" aria-labelledby="cat-b-heading">
+      <div class="container">
+        <div class="titan-category-header reveal-on-scroll">
+          <div>
+            <p class="section-eyebrow">CATEGORY B // INHERITABLE POWERS OF YMIR</p>
+            <h2 id="cat-b-heading" class="titan-category-title">THE NINE TITANS</h2>
+          </div>
+          <span class="class-tag class-tag--critical">FICTIONAL ARCHIVE CLASS: EXTREME / CRITICAL</span>
+        </div>
+
+        <!-- 1. Founding Titan -->
+        <article id="titan-founding" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/founding-titan.svg"
+              alt="Ethereal sovereign silhouette radiating pale gold light against obsidian storm clouds and cosmic mist"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-01</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Sovereign Power</span>
+              <span class="class-tag class-tag--critical">THREAT LEVEL: CRITICAL</span>
+            </div>
+            <h3 class="titan-name">FOUNDING TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Commands Pure Titans via &ldquo;the Coordinate,&rdquo; alters the memories and anatomy of Subjects of Ymir, and constructs hardened structures such as the three Walls (restricted by Karl Fritz&rsquo;s Vow Renouncing War for royal inheritors).</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">Historically manifests around 13 meters with regal proportions, though its absolute form can transcend standard scale when fully unlocked through the Paths.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">The apex power behind both the rise of the Eldian Empire and the construction of Paradis Island&rsquo;s Walls in Year 743.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Ymir Fritz, Karl Fritz, Uri Reiss, Frieda Reiss, Grisha Yeager, Eren Yeager.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Attack Titan -->
+        <article id="titan-attack" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/attack-titan.svg"
+              alt="Fierce muscular dark-haired 15-meter Attack Titan silhouette illuminated by dramatic lightning and dust"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-02</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Vanguard Striker</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">ATTACK TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Exceptional combat agility, hardening capability acquired via serum, and the unique capacity to receive glimpses of memories from future inheritors.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">15-meter muscular frame, long dark hair, sharp pointed ears, and a fierce jawless-looking grin defined by exposed serrated tendons.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Never bowed to the royal crown or Marley; throughout every era, it relentlessly pressed forward in pursuit of freedom.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Eren Kruger (&ldquo;The Owl&rdquo;), Grisha Yeager, Eren Yeager.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Colossal Titan -->
+        <article id="titan-colossal" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/colossal-titan.svg"
+              alt="Sixty-meter towering skinless Colossal Titan emerging from immense steam clouds and crimson lightning"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-03</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; God of Destruction</span>
+              <span class="class-tag class-tag--critical">THREAT LEVEL: CRITICAL</span>
+            </div>
+            <h3 class="titan-name">COLOSSAL TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Catastrophic transformation blast, towering kinetic kicks capable of smashing Wall gates, and controlled emission of scalding high-pressure steam by consuming muscle tissue.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">60 meters tall, exposed crimson musculature without skin, narrow upper body widening into massive lower legs, and minimal agility traded for unmatched scale.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">The herald of humanity&rsquo;s downfall in Year 845 and Year 850, shattering both Shiganshina and Trost outer gates; also forms the structural interior of the three Walls.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Bertolt Hoover, Armin Arlert.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Armored Titan -->
+        <article id="titan-armored" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/armored-titan.svg"
+              alt="Broad-shouldered 15-meter Armored Titan covered in weathered pale stone-like plates amidst smoke and rubble"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-04</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Siege Shield</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">ARMORED TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Near-impenetrable hardened dermal plates capable of deflecting garrison cannon fire and blades, devastating bull-charge rams, and partial armor shedding for speed bursts.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">15-meter heavily armored physique encased in segmented ivory-grey plates, leaving small flexible gaps behind knees and inner elbows.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Delivered the fatal blow breaching Wall Maria&rsquo;s inner gate in Year 845, condemning outer citizens to exile and starvation.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Reiner Braun.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Female Titan -->
+        <article id="titan-female" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/female-titan.svg"
+              alt="Athletic agile 14-meter Female Titan poised inside a misty towering dark forest with pale moonlight"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-05</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Versatility Specialist</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">FEMALE TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">High stamina and mobility, precision martial arts combat, selective skin hardening (including a protective crystal cocoon), and a piercing scream capable of attracting Pure Titans.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">14-meter athletic feminine silhouette with exposed striated muscle tissue and blonde hair.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Devastated the Survey Corps during the 57th Exterior Scouting Mission before being subdued and sealed in crystal inside Stohess District.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Annie Leonhart.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Beast Titan -->
+        <article id="titan-beast" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/beast-titan.svg"
+              alt="Towering fur-covered ape-like Beast Titan standing ominously atop dark misty cliffs under storm clouds"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-06</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Artillery Commander</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">BEAST TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Animalistic form varying by inheritor; Zeke Yeager&rsquo;s simian variant excels at hyper-accurate supersonic stone pitching and, via royal blood, triggering and directing Pure Titans made from his spinal fluid.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">17 meters tall with dark shaggy fur, elongated arms ideal for artillery throws, and intelligent speech capability.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Transformed Ragako Village, laid siege to Utgard Castle, and wiped out the bulk of the Survey Corps during the Battle of Shiganshina.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Tom Ksaver, Zeke Yeager.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Jaw Titan -->
+        <article id="titan-jaw" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/jaw-titan.svg"
+              alt="Fierce compact agile Jaw Titan with armored skull-like mask and claws crouched in dark rain-swept ruins"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-07</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Swift Predator</span>
+              <span class="class-tag class-tag--extreme">THREAT LEVEL: EXTREME</span>
+            </div>
+            <h3 class="titan-name">JAW TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Unmatched agility and leaping speed paired with hardened jaws and claws powerful enough to fracture even Titan crystal hardening.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">Compact ~5-meter frame built for ambush movement on all fours, often featuring an armored facial plate and reinforced fangs.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Key offensive asset passed through Ymir of the 104th back to Marley, proving decisive in high-speed breakthroughs and crystal breaches.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Marcel Galliard, Ymir, Porco Galliard, Falco Grice.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Cart Titan -->
+        <article id="titan-cart" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/cart-titan.svg"
+              alt="Quadrupedal Cart Titan silhouette outfitted with tactical iron harness and packs crossing dark smoky hills"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-08</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Logistics &amp; Endurance</span>
+              <span class="class-tag class-tag--high">THREAT LEVEL: HIGH</span>
+            </div>
+            <h3 class="titan-name">CART TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Extraordinary endurance allowing continuous transformation for months, rapid repeated shifting, intelligence/speech, and heavy cargo or artillery harness deployment.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">Low quadrupedal 4-meter stature with an elongated muzzle and flat back suited to saddle armor and machine-gun turrets.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Served as Marley&rsquo;s indispensable reconnaissance, rescue, and supply engine &mdash; saving Zeke Yeager and Reiner Braun from defeat in Shiganshina.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Pieck Finger.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. War Hammer Titan -->
+        <article id="titan-warhammer" class="titan-profile reveal-on-scroll" data-category="nine">
+          <div class="titan-profile-media">
+            <img
+              src="images/titans/war-hammer-titan.svg"
+              alt="Pale armored War Hammer Titan wielding a colossal crystalline war hammer amidst shattered stone spires"
+              class="titan-profile-img"
+              loading="lazy"
+            />
+            <span class="titan-code-overlay">FILE IX-09</span>
+          </div>
+          <div class="titan-profile-content">
+            <div class="titan-profile-head">
+              <span class="titan-classification">The Nine Titans &bull; Structural Hardening</span>
+              <span class="class-tag class-tag--critical">THREAT LEVEL: CRITICAL</span>
+            </div>
+            <h3 class="titan-name">WAR HAMMER TITAN</h3>
+            <div class="titan-specs">
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Abilities</span>
+                <span class="titan-spec-val">Generates hardened structural weapons (massive war hammers, ground spikes, crossbows, cages) remotely while the inheritor remains encased inside a subterranean crystal linked by tether.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Physical Traits</span>
+                <span class="titan-spec-val">15-meter slender silhouette draped in smooth ivory-white hardened tissue resembling knightly mail and a lattice visor.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Historical Significance</span>
+                <span class="titan-spec-val">Held in secrecy for generations by the aristocratic Tybur family, whose pact with Karl Fritz shaped the fall of the Eldian Empire during the Great Titan War.</span>
+              </div>
+              <div class="titan-spec-row">
+                <span class="titan-spec-label">Known Inheritors</span>
+                <span class="titan-spec-val">Lara Tybur (Tybur Family), Eren Yeager.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="next-archive-band">
+      <div class="container">
+        <p class="section-eyebrow">CONTINUE THE INVESTIGATION</p>
+        <h2 class="next-archive-title">EXPLORE RELATED VOLUMES</h2>
+        <div class="next-archive-actions">
+          <a href="history.html" class="btn btn-ghost"><span class="btn-label">HISTORY OF HUMANITY</span></a>
+          <a href="walls.html" class="btn btn-ghost"><span class="btn-label">THE THREE WALLS</span></a>
+          <a href="archives.html" class="btn btn-primary"><span class="btn-label">CLASSIFIED ARCHIVES</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="28" height="33" class="footer-emblem" />
+        <div>
+          <p class="footer-title">BEYOND THE WALLS</p>
+          <p class="footer-tagline">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">HOME</a>
+        <a href="history.html">HISTORY</a>
+        <a href="walls.html">WALLS</a>
+        <a href="titans.html">TITANS</a>
+        <a href="index.html#characters">CHARACTERS</a>
+        <a href="index.html#military">MILITARY</a>
+        <a href="archives.html">ARCHIVES</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>WEB 1.0 STATIC ARCHIVE &bull; PHASE II TITAN RESEARCH</p>
+        <p>A fictional tribute inspired by Attack on Titan (Shingeki no Kyojin).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/archives.js" defer></script>
+</body>
+</html>

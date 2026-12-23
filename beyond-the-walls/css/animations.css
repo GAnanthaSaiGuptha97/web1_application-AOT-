@@ -1,0 +1,235 @@
+/* ==========================================================================
+   BEYOND THE WALLS — Cinematic Animations & Motion System
+   Respects prefers-reduced-motion
+   ========================================================================== */
+
+/* Keyframes */
+@keyframes openRevealBlur {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes openFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-0.8%, -0.8%, 0);
+  }
+}
+
+@keyframes fogDriftA {
+  0% {
+    transform: translate3d(-4%, 0, 0);
+    opacity: 0.24;
+  }
+  50% {
+    transform: translate3d(4%, -1.5%, 0);
+    opacity: 0.36;
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0);
+    opacity: 0.24;
+  }
+}
+
+@keyframes fogDriftB {
+  0% {
+    transform: translate3d(5%, 1%, 0);
+    opacity: 0.16;
+  }
+  50% {
+    transform: translate3d(-5%, -1%, 0);
+    opacity: 0.28;
+  }
+  100% {
+    transform: translate3d(5%, 1%, 0);
+    opacity: 0.16;
+  }
+}
+
+@keyframes stemPulse {
+  0%, 100% {
+    transform: scaleY(0.75);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scaleY(1.05);
+    opacity: 0.95;
+  }
+}
+
+@keyframes modalReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Opening Gate Choreographed Entrance (Quick ~1.3s total) */
+.anim-open-seal {
+  opacity: 0;
+  animation: openFadeUp 0.7s var(--ease-cinematic) 0.08s forwards;
+}
+
+.anim-open-kicker {
+  opacity: 0;
+  animation: openFadeUp 0.65s var(--ease-cinematic) 0.2s forwards;
+}
+
+.anim-open-title {
+  opacity: 0;
+  animation: openRevealBlur 1s var(--ease-cinematic) 0.3s forwards;
+}
+
+.anim-open-subtitle {
+  opacity: 0;
+  animation: openRevealBlur 0.85s var(--ease-cinematic) 0.58s forwards;
+}
+
+.anim-open-action {
+  opacity: 0;
+  animation: openFadeUp 0.75s var(--ease-cinematic) 0.84s forwards;
+}
+
+.anim-open-tagline {
+  opacity: 0;
+  animation: openFadeUp 0.8s var(--ease-cinematic) 1s forwards;
+}
+
+/* Hero Stagger Entrance (fires when opening gate is dismissed) */
+.hero-stagger {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(22px);
+  transition:
+    opacity 0.95s var(--ease-cinematic),
+    filter 0.95s var(--ease-cinematic),
+    transform 0.95s var(--ease-cinematic);
+}
+
+body.is-entered .hero-stagger {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+body.is-entered .hero-stagger:nth-child(1) { transition-delay: 0.1s; }
+body.is-entered .hero-stagger:nth-child(2) { transition-delay: 0.24s; }
+body.is-entered .hero-stagger:nth-child(3) { transition-delay: 0.4s; }
+body.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.56s; }
+
+/* Slow Background Zoom */
+.ken-burns-slow {
+  animation: kenBurnsSlow 28s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* Subtle Atmospheric Moving Fog Layers */
+.fog-layer {
+  position: absolute;
+  inset: -12% -18%;
+  z-index: 2;
+  pointer-events: none;
+  filter: blur(42px);
+}
+
+.fog-layer-1 {
+  background: radial-gradient(ellipse 60% 30% at 35% 78%, rgba(229, 224, 213, 0.16), transparent 72%);
+  animation: fogDriftA 22s ease-in-out infinite;
+}
+
+.fog-layer-2 {
+  background: radial-gradient(ellipse 55% 24% at 72% 62%, rgba(180, 154, 105, 0.1), transparent 70%);
+  animation: fogDriftB 28s ease-in-out infinite;
+}
+
+/* Scroll Indicator Animation */
+.scroll-stem {
+  transform-origin: top center;
+  animation: stemPulse 2.8s ease-in-out infinite;
+}
+
+/* Reusable Scroll-Triggered Reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s var(--ease-cinematic),
+    transform 0.9s var(--ease-cinematic);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle Modal Entrance */
+.dossier-modal:not([hidden]) .dossier-modal-panel {
+  animation: modalReveal 0.4s var(--ease-cinematic) both;
+}
+
+/* Subtle Opening Mist Breathing */
+.opening-mist-1 {
+  animation: fogDriftA 18s ease-in-out infinite;
+}
+
+.opening-mist-2 {
+  animation: fogDriftB 24s ease-in-out infinite;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .anim-open-seal,
+  .anim-open-kicker,
+  .anim-open-title,
+  .anim-open-subtitle,
+  .anim-open-action,
+  .anim-open-tagline,
+  .hero-stagger,
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+  }
+
+  .atmosphere-canvas,
+  .fog-layer {
+    display: none;
+  }
+}

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="wingsTitle wingsDesc">
+  <title id="wingsTitle">Wings of Freedom Insignia</title>
+  <desc id="wingsDesc">A heraldic military archive emblem featuring overlapping white and midnight-steel wings over a gothic dark shield trimmed in muted gold.</desc>
+  <defs>
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2328" />
+      <stop offset="55%" stop-color="#111317" />
+      <stop offset="100%" stop-color="#090A0D" />
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4BC8B" />
+      <stop offset="50%" stop-color="#B49A69" />
+      <stop offset="100%" stop-color="#6F5C3B" />
+    </linearGradient>
+    <linearGradient id="wingLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2ECE0" />
+      <stop offset="55%" stop-color="#DCD5C6" />
+      <stop offset="100%" stop-color="#9A9486" />
+    </linearGradient>
+    <linearGradient id="wingShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F566D" />
+      <stop offset="55%" stop-color="#223244" />
+      <stop offset="100%" stop-color="#121B26" />
+    </linearGradient>
+    <filter id="emblemGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+    <clipPath id="shieldClip">
+      <path d="M160 28 C118 28 74 36 46 46 L46 178 C46 258 98 318 160 350 C222 318 274 258 274 178 L274 46 C246 36 202 28 160 28 Z" />
+    </clipPath>
+  </defs>
+
+  <g filter="url(#emblemGlow)">
+    <!-- Outer Gothic Shield Frame -->
+    <path d="M160 16 C113 16 66 25 34 36 L34 180 C34 268 92 332 160 366 C228 332 286 268 286 180 L286 36 C254 25 207 16 160 16 Z"
+          fill="none" stroke="url(#goldTrim)" stroke-width="2.2" opacity="0.92" />
+
+    <!-- Shield Field -->
+    <path d="M160 28 C118 28 74 36 46 46 L46 178 C46 258 98 318 160 350 C222 318 274 258 274 178 L274 46 C246 36 202 28 160 28 Z"
+          fill="url(#shieldBg)" stroke="#3B3A36" stroke-width="1.4" />
+
+    <!-- Subtle Vertical Archival Divider Inside Shield -->
+    <g clip-path="url(#shieldClip)">
+      <path d="M160 28 L160 350" stroke="#B49A69" stroke-width="0.7" opacity="0.18" />
+      <path d="M46 146 L274 146" stroke="#B49A69" stroke-width="0.5" opacity="0.12" />
+      <path d="M160 28 L274 142 L274 350 L160 350 Z" fill="#0B0E12" opacity="0.35" />
+    </g>
+
+    <!-- Back (Right) Wing - Deep Midnight Steel -->
+    <g id="wing-right" stroke="#0C1118" stroke-width="1.6" stroke-linejoin="round">
+      <!-- Outer Primary Feathers -->
+      <path d="M164 134 C196 102 238 78 274 70 C268 88 250 105 224 120 C248 111 268 106 286 104 C272 122 250 135 222 146 C246 141 264 138 279 139 C264 155 240 166 214 172 C236 171 252 171 266 174 C248 189 224 196 201 198 C221 200 236 204 248 210 C228 221 203 224 182 222 C199 228 213 235 223 243 C201 249 178 247 160 238 C161 204 162 168 164 134 Z"
+            fill="url(#wingShadow)" />
+      <!-- Upper Covert Wing Edge -->
+      <path d="M162 168 C184 136 218 108 256 92 C238 114 212 135 186 152 C208 144 232 135 256 128 C234 150 206 167 178 178 C200 175 220 172 238 172 C214 190 187 200 161 202 Z"
+            fill="#344B61" opacity="0.88" stroke="#6B839B" stroke-width="0.7" />
+      <!-- Lower Secondary Tip -->
+      <path d="M158 232 C173 250 190 264 206 274 C187 272 168 263 154 248 Z"
+            fill="#1B2836" stroke="#536B82" stroke-width="0.8" />
+    </g>
+
+    <!-- Front (Left) Wing - Aged Ivory Freedom -->
+    <g id="wing-left" stroke="#151719" stroke-width="1.6" stroke-linejoin="round">
+      <!-- Outer Primary Feathers -->
+      <path d="M160 128 C126 95 84 71 46 62 C52 82 72 101 99 117 C72 108 51 102 32 100 C47 119 71 133 101 144 C76 139 56 137 40 138 C57 155 82 166 109 172 C86 171 68 171 54 175 C73 190 98 197 122 199 C101 202 85 206 72 213 C94 224 120 226 142 224 C124 231 109 238 98 247 C122 253 147 250 166 239 C165 202 163 164 160 128 Z"
+            fill="url(#wingLight)" />
+      <!-- Upper Layered Coverts -->
+      <path d="M160 164 C138 131 103 102 64 85 C83 108 110 130 136 148 C113 139 88 130 64 123 C87 146 116 164 144 175 C121 172 100 169 82 169 C106 188 134 198 160 200 Z"
+            fill="#F4EEE3" opacity="0.92" stroke="#8C8678" stroke-width="0.7" />
+      <!-- Lower Secondary Tip -->
+      <path d="M162 232 C147 254 129 271 112 284 C134 281 154 268 168 250 Z"
+            fill="#CFC7B6" stroke="#4D483F" stroke-width="0.9" />
+    </g>
+
+    <!-- Heraldic Spine & Pin -->
+    <g>
+      <path d="M160 120 L165 138 L160 264 L155 138 Z" fill="#151719" opacity="0.65" />
+      <polygon points="160,114 167,128 160,142 153,128" fill="url(#goldTrim)" stroke="#090A0D" stroke-width="1.2" />
+      <polygon points="160,256 165,268 160,280 155,268" fill="url(#goldTrim)" stroke="#090A0D" stroke-width="1" />
+    </g>
+
+    <!-- Subtle Bottom Archival Flourish -->
+    <path d="M126 306 L160 324 L194 306" fill="none" stroke="url(#goldTrim)" stroke-width="1.2" opacity="0.75" />
+    <circle cx="160" cy="301" r="2.2" fill="#B49A69" opacity="0.8" />
+    <path d="M98 60 L160 44 L222 60" fill="none" stroke="url(#goldTrim)" stroke-width="0.9" opacity="0.55" />
+  </g>
+</svg>

@@ -3,27 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Beyond the Walls — An ancient classified archive documenting humanity's struggle against the Titans. Humanity's Freedom Begins Where Fear Ends." />
-  <title>BEYOND THE WALLS — Classified Archive</title>
+  <meta name="description" content="Beyond the Walls — An editorial Attack on Titan cinematic archive documenting humanity's struggle for freedom." />
+  <title>BEYOND THE WALLS — Editorial Archive</title>
 
-  <!-- Google Fonts: Cinzel, Cormorant Garamond, Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-  <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/animations.css" />
-
-  <!-- Favicon (inline SVG crest) -->
   <link rel="icon" type="image/svg+xml" href="images/insignias/wings-of-freedom.svg" />
 </head>
 <body class="is-locked">
-  <!-- Global Atmospheric Overlays -->
   <div class="film-grain" aria-hidden="true"></div>
-  <div class="vignette-frame" aria-hidden="true"></div>
 
-  <!-- A. Opening Experience Overlay -->
+  <!-- A. Opening Experience (Minimal Light Editorial Title Card) -->
   <section id="opening-screen" class="opening-screen" role="dialog" aria-modal="true" aria-labelledby="opening-title">
     <div class="opening-backdrop" aria-hidden="true">
       <div class="opening-glow"></div>
@@ -34,11 +28,11 @@
     <div class="opening-content">
       <div class="opening-seal anim-open-seal" aria-hidden="true">
         <span class="seal-line"></span>
-        <img src="images/insignias/wings-of-freedom.svg" alt="" width="44" height="52" class="opening-emblem" />
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="48" height="57" class="opening-emblem" />
         <span class="seal-line"></span>
       </div>
 
-      <p class="opening-kicker anim-open-kicker">CLASSIFIED ARCHIVE // YEAR 850</p>
+      <p class="opening-kicker anim-open-kicker">CLASSIFIED ARCHIVE // PARADIS RECORD</p>
 
       <h1 id="opening-title" class="opening-title anim-open-title">
         BEYOND THE WALLS
@@ -51,7 +45,6 @@
       <div class="opening-action anim-open-action">
         <button id="enter-archives-btn" type="button" class="btn btn-primary btn-enter">
           <span class="btn-label">ENTER THE ARCHIVES</span>
-          <span class="btn-line" aria-hidden="true"></span>
         </button>
       </div>
     </div>
@@ -61,10 +54,10 @@
     </p>
   </section>
 
-  <!-- Fixed Minimal Navigation Bar -->
+  <!-- Fixed Minimal Translucent Navigation Bar -->
   <header id="site-header" class="site-header">
     <div class="nav-container">
-      <a href="#home" class="brand-logo" aria-label="Beyond the Walls Home">
+      <a href="index.html" class="brand-logo" aria-label="Beyond the Walls Home">
         <img src="images/insignias/wings-of-freedom.svg" alt="" width="24" height="28" class="brand-emblem" />
         <span class="brand-text">BEYOND THE WALLS</span>
       </a>
@@ -75,8 +68,8 @@
           <li><a href="history.html" class="nav-link">HISTORY</a></li>
           <li><a href="walls.html" class="nav-link">WALLS</a></li>
           <li><a href="titans.html" class="nav-link">TITANS</a></li>
-          <li><a href="#characters" class="nav-link">CHARACTERS</a></li>
-          <li><a href="#military" class="nav-link">MILITARY</a></li>
+          <li><a href="characters.html" class="nav-link">CHARACTERS</a></li>
+          <li><a href="military.html" class="nav-link">MILITARY</a></li>
           <li><a href="archives.html" class="nav-link">ARCHIVES</a></li>
         </ul>
       </nav>
@@ -88,229 +81,244 @@
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer (Placed outside header to avoid backdrop-filter containing block) -->
+  <!-- Solid Full-Height Mobile Navigation Drawer -->
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" aria-hidden="true">
     <ul class="mobile-nav-list">
       <li><a href="index.html" class="mobile-nav-link"><span class="mobile-index">01</span>HOME</a></li>
       <li><a href="history.html" class="mobile-nav-link"><span class="mobile-index">02</span>HISTORY</a></li>
       <li><a href="walls.html" class="mobile-nav-link"><span class="mobile-index">03</span>WALLS</a></li>
       <li><a href="titans.html" class="mobile-nav-link"><span class="mobile-index">04</span>TITANS</a></li>
-      <li><a href="#characters" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
-      <li><a href="#military" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
+      <li><a href="characters.html" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
+      <li><a href="military.html" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
       <li><a href="archives.html" class="mobile-nav-link"><span class="mobile-index">07</span>ARCHIVES</a></li>
     </ul>
     <p class="mobile-nav-footer">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
   </nav>
 
   <main id="main-content">
-    <!-- B. Full-Screen Hero Section -->
+    <!-- A. Full-Screen Cinematic Hero Section -->
     <section id="home" class="hero-section" aria-label="Introduction">
       <div class="hero-media" data-parallax="0.18">
         <img
           src="images/backgrounds/hero-wall-maria.jpg"
-          alt="A massive ancient stone wall shrouded in dark storm clouds with the distant silhouette of a colossal Titan looming beyond the parapet"
+          alt="A massive ancient stone wall shrouded in atmospheric clouds with the distant silhouette of a colossal Titan beyond the parapet"
           class="hero-bg-img ken-burns-slow"
           fetchpriority="high"
         />
       </div>
       <div class="hero-overlay" aria-hidden="true"></div>
-      <div class="fog-layer fog-layer-1" aria-hidden="true"></div>
-      <div class="fog-layer fog-layer-2" aria-hidden="true"></div>
       <canvas id="atmosphere-canvas" class="atmosphere-canvas" aria-hidden="true"></canvas>
 
-      <div class="hero-inner container">
+      <div class="hero-inner">
         <div class="archive-meta hero-stagger">
           <span class="meta-dot" aria-hidden="true"></span>
           <span>FILE 001 &mdash; PARADIS RECORD</span>
           <span class="meta-divider" aria-hidden="true"></span>
-          <span>RESTRICTED ACCESS</span>
+          <span>SHINGEKI NO KYOJIN</span>
         </div>
 
         <h2 class="hero-heading hero-stagger">
-          THE WORLD IS NOT<br />WHAT YOU THINK.
+          BEYOND THE WALLS
         </h2>
 
         <p class="hero-copy hero-stagger">
-          For a century, humanity believed these walls would protect them.
-          But beyond them lies a truth far more terrifying.
+          Humanity&rsquo;s freedom begins where fear ends.
         </p>
 
         <div class="hero-actions hero-stagger">
           <a href="archives.html" class="btn btn-primary">
             <span class="btn-label">EXPLORE THE ARCHIVES</span>
           </a>
-          <a href="history.html" class="btn btn-ghost">
+          <a href="history.html" class="btn btn-on-media">
             <span class="btn-label">DISCOVER HUMANITY&rsquo;S HISTORY</span>
           </a>
         </div>
       </div>
 
-      <a href="#the-walls" class="scroll-indicator" aria-label="Scroll to the Three Walls">
-        <span class="scroll-label">DESCEND</span>
+      <a href="#introduction" class="scroll-indicator" aria-label="Scroll to Introduction">
+        <span class="scroll-label">SCROLL</span>
         <span class="scroll-stem" aria-hidden="true"></span>
       </a>
     </section>
 
-    <!-- C. Cinematic Storytelling Section: Three Walls -->
-    <section id="the-walls" class="walls-section" aria-labelledby="walls-heading">
-      <div class="walls-intro container reveal-on-scroll">
-        <p class="section-eyebrow">ARCHIVAL SURVEY // PERIMETER DESIGNATION</p>
-        <h2 id="walls-heading" class="section-heading">
-          THREE WALLS.<br />ONE HUMANITY.<br /><span class="accent-gold">COUNTLESS SECRETS.</span>
-        </h2>
-        <div class="ornamental-rule" aria-hidden="true">
-          <span class="rule-line"></span>
-          <span class="rule-diamond"></span>
-          <span class="rule-line"></span>
+    <!-- B. Editorial Introduction Split Section -->
+    <section id="introduction" class="intro-editorial-section" aria-labelledby="intro-heading">
+      <div class="container intro-editorial-grid">
+        <figure class="intro-media-frame reveal-on-scroll">
+          <img
+            src="images/historical/eldian-origins.jpg"
+            alt="A colossal ancient tree gripping misty northern mountain cliffs among weathered runestones"
+            class="intro-media-img"
+            loading="lazy"
+          />
+          <figcaption class="intro-media-caption">
+            <span>FIG. 001 &mdash; RECONSTRUCTED PRE-WALL LANDSCAPE</span>
+            <span>ARCHIVE EDITION</span>
+          </figcaption>
+        </figure>
+
+        <div class="intro-copy-col reveal-on-scroll">
+          <p class="section-eyebrow">INTRODUCTION // THE ARCHIVE</p>
+          <h2 id="intro-heading" class="section-heading">
+            THE WORLD BEYOND<br />HUMANITY&rsquo;S<br /><span class="accent-crimson">UNDERSTANDING.</span>
+          </h2>
+          <p class="intro-prose">
+            For a century, humanity believed three concentric walls protected the last remnants of civilization. Behind fifty meters of weathered stone, generations grew up unaware of oceans, rival nations, and the true origin of the giants waiting beyond the gate.
+          </p>
+          <p class="intro-prose" style="margin-top: 1rem;">
+            This curated digital archive gathers surviving records, tactical schematics, Titan classifications, and sealed documents charting the long struggle toward the truth.
+          </p>
+
+          <div class="intro-stats">
+            <div>
+              <p class="stat-value">03</p>
+              <p class="stat-label">Concentric Walls</p>
+            </div>
+            <div>
+              <p class="stat-value">50m</p>
+              <p class="stat-label">Perimeter Height</p>
+            </div>
+            <div>
+              <p class="stat-value">107</p>
+              <p class="stat-label">Years of Silence</p>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Wall 01: Wall Maria -->
-      <article id="wall-maria" class="wall-panel wall-panel--right" aria-labelledby="wall-maria-title">
-        <div class="wall-media" data-parallax="0.12">
-          <img
-            src="images/backgrounds/wall-maria.jpg"
-            alt="The colossal outermost barrier of Wall Maria overlooking a desolate misty plain beneath dark blood-tinted twilight clouds"
-            class="wall-bg-img"
-            loading="lazy"
-          />
+    <!-- C. Three Walls Editorial Grid Section -->
+    <section id="the-walls" class="walls-grid-section" aria-labelledby="walls-heading">
+      <div class="container">
+        <div class="walls-section-header reveal-on-scroll">
+          <p class="section-eyebrow">PERIMETER SURVEY // PARADIS ISLAND</p>
+          <h2 id="walls-heading" class="section-heading">
+            THREE WALLS. ONE HUMANITY.<br /><span class="accent-crimson">COUNTLESS SECRETS.</span>
+          </h2>
+          <p class="section-lead" style="margin-top: 1rem;">
+            Raised in Year 743 to shelter a fleeing nation, each concentric ring carried its own geography, defenses, and quiet social divide.
+          </p>
         </div>
-        <div class="wall-overlay wall-overlay--right" aria-hidden="true"></div>
 
-        <div class="container wall-content-grid wall-content-grid--right">
-          <div class="wall-text-block reveal-on-scroll">
-            <div class="wall-code">
-              <span class="wall-num">I</span>
-              <span class="wall-classification">OUTER PERIMETER &bull; RADIUS 480 KM</span>
+        <div class="walls-editorial-grid reveal-stagger">
+          <!-- Wall Maria Card -->
+          <article class="wall-card reveal-on-scroll">
+            <div class="wall-card-media">
+              <img
+                src="images/backgrounds/wall-maria.jpg"
+                alt="Outermost stone wall and sealed iron gate of Wall Maria beneath dark storm clouds"
+                class="wall-card-img"
+                loading="lazy"
+              />
+              <span class="wall-card-badge wall-card-badge--crimson">BREACHED &bull; 845</span>
             </div>
-            <h3 id="wall-maria-title" class="wall-title">WALL MARIA</h3>
-            <p class="wall-quote">
-              &ldquo;The outermost boundary. The first line of humanity&rsquo;s survival.&rdquo;
-            </p>
-            <p class="wall-footnote">
-              Rising fifty meters above the frontier plains, Wall Maria stood for one hundred and seven years as the silent border between civilization and the unknown.
-            </p>
-            <div class="wall-datum">
-              <span class="datum-label">STATUS</span>
-              <span class="datum-value datum-alert">BREACHED &mdash; YEAR 845</span>
+            <div class="wall-card-body">
+              <p class="wall-card-meta">PERIMETER I &bull; RADIUS ~480 KM</p>
+              <h3 class="wall-card-title">WALL MARIA</h3>
+              <p class="wall-card-desc">
+                The outermost boundary and the first line of humanity&rsquo;s survival. Rising above the frontier plains, its breach in Shiganshina ended a century of peace.
+              </p>
+              <a href="walls.html#wall-maria" class="wall-card-link">
+                <span>READ PERIMETER RECORD</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
-          </div>
-        </div>
-      </article>
+          </article>
 
-      <!-- Wall 02: Wall Rose -->
-      <article id="wall-rose" class="wall-panel wall-panel--left" aria-labelledby="wall-rose-title">
-        <div class="wall-media" data-parallax="0.12">
-          <img
-            src="images/backgrounds/wall-rose.jpg"
-            alt="Wall Rose curving solemnly around a shadowed medieval town illuminated by faint amber lanterns in evening fog"
-            class="wall-bg-img"
-            loading="lazy"
-          />
-        </div>
-        <div class="wall-overlay wall-overlay--left" aria-hidden="true"></div>
+          <!-- Wall Rose Card -->
+          <article class="wall-card reveal-on-scroll">
+            <div class="wall-card-media">
+              <img
+                src="images/backgrounds/wall-rose.jpg"
+                alt="Wall Rose curving around a shadowed medieval town glowing with warm amber lanterns"
+                class="wall-card-img"
+                loading="lazy"
+              />
+              <span class="wall-card-badge wall-card-badge--sage">ACTIVE DEFENSE</span>
+            </div>
+            <div class="wall-card-body">
+              <p class="wall-card-meta">PERIMETER II &bull; RADIUS ~380 KM</p>
+              <h3 class="wall-card-title">WALL ROSE</h3>
+              <p class="wall-card-desc">
+                The second sanctuary protecting the remaining population. After Year 845, its farmland and frontline garrisons anchored humanity&rsquo;s desperate defense.
+              </p>
+              <a href="walls.html#wall-rose" class="wall-card-link">
+                <span>READ PERIMETER RECORD</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
 
-        <div class="container wall-content-grid">
-          <div class="wall-text-block reveal-on-scroll">
-            <div class="wall-code">
-              <span class="wall-num">II</span>
-              <span class="wall-classification">MIDDLE RING &bull; RADIUS 380 KM</span>
+          <!-- Wall Sina Card -->
+          <article class="wall-card reveal-on-scroll">
+            <div class="wall-card-media">
+              <img
+                src="images/backgrounds/wall-sina.jpg"
+                alt="Monumental stone spires and inner wall of Wall Sina pierced by shafts of golden light"
+                class="wall-card-img"
+                loading="lazy"
+              />
+              <span class="wall-card-badge">INNER SANCTUARY</span>
             </div>
-            <h3 id="wall-rose-title" class="wall-title">WALL ROSE</h3>
-            <p class="wall-quote">
-              &ldquo;The second sanctuary, protecting the remaining population.&rdquo;
-            </p>
-            <p class="wall-footnote">
-              After the fall of the outer district, millions retreated behind this stone ring, clinging to strained harvests, quiet prayers, and fragile vigilance.
-            </p>
-            <div class="wall-datum">
-              <span class="datum-label">STATUS</span>
-              <span class="datum-value">ACTIVE DEFENSE LINE</span>
+            <div class="wall-card-body">
+              <p class="wall-card-meta">PERIMETER III &bull; RADIUS ~250 KM</p>
+              <h3 class="wall-card-title">WALL SINA</h3>
+              <p class="wall-card-desc">
+                The innermost wall sheltering the privileged heart of civilization, the royal crown, and the suppressed archives behind the truth.
+              </p>
+              <a href="walls.html#wall-sina" class="wall-card-link">
+                <span>READ PERIMETER RECORD</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
-          </div>
+          </article>
         </div>
-      </article>
-
-      <!-- Wall 03: Wall Sina -->
-      <article id="wall-sina" class="wall-panel wall-panel--right" aria-labelledby="wall-sina-title">
-        <div class="wall-media" data-parallax="0.12">
-          <img
-            src="images/backgrounds/wall-sina.jpg"
-            alt="The innermost fortress wall of Wall Sina framing dark classical spires pierced by pale muted gold light shafts"
-            class="wall-bg-img"
-            loading="lazy"
-          />
-        </div>
-        <div class="wall-overlay wall-overlay--right" aria-hidden="true"></div>
-
-        <div class="container wall-content-grid wall-content-grid--right">
-          <div class="wall-text-block reveal-on-scroll">
-            <div class="wall-code">
-              <span class="wall-num">III</span>
-              <span class="wall-classification">INNER CITADEL &bull; RADIUS 250 KM</span>
-            </div>
-            <h3 id="wall-sina-title" class="wall-title">WALL SINA</h3>
-            <p class="wall-quote">
-              &ldquo;The innermost wall, sheltering the privileged heart of civilization.&rdquo;
-            </p>
-            <p class="wall-footnote">
-              Behind guarded gates and silent stone arches, the crown keeps its counsel while truth remains sealed beneath centuries of quiet obedience.
-            </p>
-            <div class="wall-datum">
-              <span class="datum-label">STATUS</span>
-              <span class="datum-value datum-gold">RESTRICTED JURISDICTION</span>
-            </div>
-          </div>
-        </div>
-      </article>
+      </div>
     </section>
 
     <!-- D. Survey Corps Section -->
     <section id="survey-corps" class="survey-section" aria-labelledby="survey-heading">
-      <div class="survey-media" data-parallax="0.15">
-        <img
-          src="images/backgrounds/survey-corps.jpg"
-          alt="Cloaked Survey Corps scouts riding across a windswept dark plain beneath brooding storm clouds toward the unknown horizon"
-          class="survey-bg-img"
-          loading="lazy"
-        />
-      </div>
-      <div class="survey-overlay" aria-hidden="true"></div>
+      <div class="container survey-grid">
+        <div class="reveal-on-scroll">
+          <div class="survey-emblem-row">
+            <img
+              src="images/insignias/wings-of-freedom.svg"
+              alt="Wings of Freedom insignia of the Survey Corps"
+              width="68"
+              height="81"
+              class="survey-insignia"
+            />
+            <span class="survey-emblem-rule" aria-hidden="true"></span>
+            <span class="section-eyebrow" style="margin-bottom: 0;">SCOUT REGIMENT</span>
+          </div>
 
-      <div class="container survey-inner reveal-on-scroll">
-        <div class="insignia-frame">
-          <span class="insignia-corner insignia-corner--tl" aria-hidden="true"></span>
-          <span class="insignia-corner insignia-corner--tr" aria-hidden="true"></span>
-          <span class="insignia-corner insignia-corner--bl" aria-hidden="true"></span>
-          <span class="insignia-corner insignia-corner--br" aria-hidden="true"></span>
+          <h2 id="survey-heading" class="survey-heading">
+            DEDICATED TO THE<br /><span class="accent-crimson">FREEDOM</span> OF HUMANITY.
+          </h2>
+
+          <p class="survey-copy">
+            &ldquo;Beyond these walls lies danger. Beyond these walls lies freedom. And beyond these walls, the brave continue to fight.&rdquo;
+          </p>
+
+          <div class="survey-action">
+            <a href="military.html#survey-corps" class="btn btn-military">
+              <span class="btn-label">MEET THE SURVEY CORPS</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="survey-visual-card reveal-on-scroll">
           <img
-            src="images/insignias/wings-of-freedom.svg"
-            alt="Wings of Freedom insignia of the Survey Corps"
-            width="150"
-            height="178"
-            class="survey-insignia"
+            src="images/backgrounds/survey-corps.jpg"
+            alt="Cloaked Survey Corps scouts riding across a windswept plain toward an open horizon beneath storm clouds"
+            class="survey-visual-img"
+            loading="lazy"
           />
-        </div>
-
-        <p class="section-eyebrow">SCOUT REGIMENT // RECONNAISSANCE CORPS</p>
-        <h2 id="survey-heading" class="survey-heading">
-          DEDICATED TO THE<br />FREEDOM OF HUMANITY.
-        </h2>
-
-        <p class="survey-copy">
-          &ldquo;Beyond these walls lies danger. Beyond these walls lies freedom.
-          And beyond these walls, the brave continue to fight.&rdquo;
-        </p>
-
-        <div class="survey-action">
-          <a href="#military" class="btn btn-military">
-            <span class="btn-label">MEET THE SURVEY CORPS</span>
-          </a>
-        </div>
+        </figure>
       </div>
     </section>
 
-    <!-- Classified Archive Index (Valid Destinations for Future Phases) -->
+    <!-- Classified Volumes Index Ledger (Preserved Phase 1 & 2 Anchors) -->
     <section id="archives" class="archive-index-section" aria-labelledby="archives-heading">
       <div class="container">
         <div class="archive-index-header reveal-on-scroll">
@@ -319,7 +327,7 @@
             <h2 id="archives-heading" class="archive-index-heading">CLASSIFIED VOLUMES</h2>
           </div>
           <p class="archive-index-note">
-            Phase II Volumes now declassified. Personnel and Military Regiments remain sealed until Phase III.
+            All seven archival volumes are now open &mdash; spanning History, the Three Walls, Titan Research, Personnel, Military Regiments, and Restricted Vault folios.
           </p>
         </div>
 
@@ -328,12 +336,10 @@
             <span class="ledger-id">VOL. II</span>
             <div class="ledger-main">
               <h3 class="ledger-title">HUMANITY&rsquo;S HISTORY</h3>
-              <p class="ledger-desc">A chronological chronicle from the erection of the Walls to the fall of Shiganshina.</p>
+              <p class="ledger-desc">A chronological chronicle from the Eldian Empire to the fall of Shiganshina.</p>
             </div>
-            <span class="ledger-status" style="color: #8CA288;">PHASE II &bull; DECLASSIFIED</span>
-            <a href="history.html" class="ledger-action">
-              <span>OPEN VOLUME</span>
-            </a>
+            <span class="ledger-status ledger-status--open">DECLASSIFIED &bull; OPEN</span>
+            <a href="history.html" class="ledger-action"><span>OPEN VOLUME</span></a>
           </article>
 
           <article id="titans" class="ledger-row" role="listitem" tabindex="-1">
@@ -342,10 +348,8 @@
               <h3 class="ledger-title">TITAN CLASSIFICATIONS</h3>
               <p class="ledger-desc">Field observations, behavioral patterns, and documented records of the Nine.</p>
             </div>
-            <span class="ledger-status" style="color: #8CA288;">PHASE II &bull; DECLASSIFIED</span>
-            <a href="titans.html" class="ledger-action">
-              <span>OPEN VOLUME</span>
-            </a>
+            <span class="ledger-status ledger-status--open">DECLASSIFIED &bull; OPEN</span>
+            <a href="titans.html" class="ledger-action"><span>OPEN VOLUME</span></a>
           </article>
 
           <article id="characters" class="ledger-row" role="listitem" tabindex="-1">
@@ -354,10 +358,8 @@
               <h3 class="ledger-title">PERSONNEL FILES</h3>
               <p class="ledger-desc">Service dossiers of the soldiers, commanders, and witnesses who shaped the frontier.</p>
             </div>
-            <span class="ledger-status">PHASE III &bull; SEALED</span>
-            <a href="#characters" class="ledger-action" data-dossier="characters">
-              <span>VIEW STATUS</span>
-            </a>
+            <span class="ledger-status ledger-status--open">DECLASSIFIED &bull; OPEN</span>
+            <a href="characters.html" class="ledger-action"><span>OPEN VOLUME</span></a>
           </article>
 
           <article id="military" class="ledger-row" role="listitem" tabindex="-1">
@@ -366,45 +368,47 @@
               <h3 class="ledger-title">MILITARY REGIMENTS</h3>
               <p class="ledger-desc">Command structure of the Survey Corps, Garrison Regiment, and Military Police Brigade.</p>
             </div>
-            <span class="ledger-status">PHASE III &bull; SEALED</span>
-            <a href="#military" class="ledger-action" data-dossier="military">
-              <span>VIEW STATUS</span>
-            </a>
+            <span class="ledger-status ledger-status--open">DECLASSIFIED &bull; OPEN</span>
+            <a href="military.html" class="ledger-action"><span>OPEN VOLUME</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- E. Final Homepage Section -->
-    <section id="final-statement" class="final-section" aria-labelledby="final-heading">
-      <div class="final-media" data-parallax="0.14">
-        <img
-          src="images/backgrounds/final-freedom.jpg"
-          alt="A solitary cloaked figure standing upon a high stone wall overlooking a dark misty sea toward a distant crimson and gold horizon"
-          class="final-bg-img"
-          loading="lazy"
-        />
-      </div>
-      <div class="final-overlay" aria-hidden="true"></div>
+    <!-- E. Final Call-To-Action -->
+    <div class="final-cta-wrap">
+      <div class="container">
+        <section id="final-statement" class="final-section reveal-on-scroll" aria-labelledby="final-heading">
+          <div class="final-media" data-parallax="0.14">
+            <img
+              src="images/backgrounds/final-freedom.jpg"
+              alt="A solitary cloaked figure overlooking a sea of mist toward a distant crimson and gold dawn horizon"
+              class="final-bg-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="final-overlay" aria-hidden="true"></div>
 
-      <div class="container final-inner reveal-on-scroll">
-        <p class="section-eyebrow">LAST ENTRY // UNCLASSIFIED</p>
-        <h2 id="final-heading" class="final-heading">
-          IF WE DON&rsquo;T FIGHT,<br />WE CAN&rsquo;T WIN.
-        </h2>
-        <p class="final-copy">
-          &ldquo;Humanity&rsquo;s story is written by those who dare to move forward.&rdquo;
-        </p>
-        <div class="final-action">
-          <a href="history.html" class="btn btn-primary btn-final">
-            <span class="btn-label">ENTER THE HISTORY ARCHIVES</span>
-          </a>
-        </div>
+          <div class="final-inner">
+            <p class="section-eyebrow">CLOSING ENTRY // ARCHIVE EDITION</p>
+            <h2 id="final-heading" class="final-heading">
+              THE STORY OF HUMANITY<br />IS FAR FROM OVER.
+            </h2>
+            <p class="final-copy">
+              &ldquo;Humanity&rsquo;s story is written by those who dare to move forward.&rdquo;
+            </p>
+            <div class="final-action">
+              <a href="history.html" class="btn btn-primary">
+                <span class="btn-label">ENTER THE HISTORY ARCHIVES</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
-  <!-- Minimal Archival Footer -->
+  <!-- Global Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -420,19 +424,19 @@
         <a href="history.html">HISTORY</a>
         <a href="walls.html">WALLS</a>
         <a href="titans.html">TITANS</a>
-        <a href="#characters">CHARACTERS</a>
-        <a href="#military">MILITARY</a>
+        <a href="characters.html">CHARACTERS</a>
+        <a href="military.html">MILITARY</a>
         <a href="archives.html">ARCHIVES</a>
       </nav>
 
       <div class="footer-meta">
-        <p>WEB 1.0 STATIC ARCHIVE &bull; PHASE I FOUNDATION</p>
+        <p>WEB 1.0 STATIC ARCHIVE &bull; PHASE IV COMPLETE ARCHIVE</p>
         <p>A fictional tribute inspired by Attack on Titan (Shingeki no Kyojin).</p>
       </div>
     </div>
   </footer>
 
-  <!-- Classified Dispatch Modal (For Sealed Future-Phase Volumes) -->
+  <!-- Classified Dispatch Modal -->
   <div id="dossier-modal" class="dossier-modal" role="dialog" aria-modal="true" aria-labelledby="dossier-modal-title" hidden>
     <div class="dossier-modal-backdrop" data-close-modal></div>
     <div class="dossier-modal-panel">
@@ -449,7 +453,6 @@
     </div>
   </div>
 
-  <!-- Scripts (Deferred, Classic Non-Module for file:// Compatibility) -->
   <script src="js/main.js" defer></script>
   <script src="js/animations.js" defer></script>
 </body>

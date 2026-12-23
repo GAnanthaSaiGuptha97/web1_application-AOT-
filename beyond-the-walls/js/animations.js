@@ -1,6 +1,6 @@
 /* ==========================================================================
-   BEYOND THE WALLS — Visual Animations, Scroll Reveals & Atmosphere
-   Lightweight, GPU-friendly, respects prefers-reduced-motion.
+   BEYOND THE WALLS — Phase 3 Parallax, Scroll Reveals & Subtle Atmosphere
+   Lightweight, GPU-friendly, disables heavy parallax on mobile/reduced-motion.
    ========================================================================== */
 
 (function () {
@@ -31,8 +31,8 @@
         });
       },
       {
-        rootMargin: '0px 0px -10% 0px',
-        threshold: 0.12
+        rootMargin: '0px 0px -8% 0px',
+        threshold: 0.08
       }
     );
 
@@ -41,7 +41,7 @@
     });
   }
 
-  /* 2. Subtle Scroll Parallax Using requestAnimationFrame */
+  /* 2. Selective Smooth Parallax Using requestAnimationFrame */
   function initParallax() {
     if (prefersReducedMotion) return;
 
@@ -51,18 +51,27 @@
     var ticking = false;
 
     function updateParallax() {
+      // Simplify/disable vertical parallax on narrow mobile screens for silky scrolling
+      if (window.innerWidth < 768) {
+        layers.forEach(function (layer) {
+          layer.style.transform = '';
+        });
+        ticking = false;
+        return;
+      }
+
       var vh = window.innerHeight || 800;
 
       layers.forEach(function (layer) {
-        var speed = parseFloat(layer.getAttribute('data-parallax')) || 0.1;
+        var speed = parseFloat(layer.getAttribute('data-parallax')) || 0.12;
         var parent = layer.parentElement;
         if (!parent) return;
 
         var rect = parent.getBoundingClientRect();
-        if (rect.bottom < -120 || rect.top > vh + 120) return;
+        if (rect.bottom < -160 || rect.top > vh + 160) return;
 
         var progress = (rect.top + rect.height * 0.5 - vh * 0.5) / vh;
-        var offset = Math.max(-44, Math.min(44, progress * speed * -140));
+        var offset = Math.max(-42, Math.min(42, progress * speed * -150));
         layer.style.transform = 'translate3d(0, ' + offset.toFixed(2) + 'px, 0)';
       });
 
@@ -81,7 +90,7 @@
     window.addEventListener('resize', requestTick, { passive: true });
   }
 
-  /* 3. Subtle Atmospheric Ash / Dust / Ember Particles */
+  /* 3. Subtle Floating Atmosphere Dust Motes (Hero Only) */
   function initAtmosphereParticles() {
     if (prefersReducedMotion) return;
 
@@ -106,21 +115,19 @@
     }
 
     function createParticle() {
-      var isEmber = Math.random() < 0.16;
       return {
         x: Math.random() * width,
         y: Math.random() * height,
-        r: isEmber ? Math.random() * 1.6 + 0.7 : Math.random() * 1.9 + 0.5,
-        vx: (Math.random() - 0.35) * 0.24,
-        vy: -(Math.random() * 0.28 + 0.08),
-        alpha: isEmber ? Math.random() * 0.45 + 0.2 : Math.random() * 0.28 + 0.08,
-        color: isEmber ? '180, 118, 86' : '229, 224, 213'
+        r: Math.random() * 1.6 + 0.5,
+        vx: (Math.random() - 0.35) * 0.2,
+        vy: -(Math.random() * 0.22 + 0.06),
+        alpha: Math.random() * 0.28 + 0.08
       };
     }
 
     function populate() {
       particles = [];
-      var count = width < 768 ? 18 : 34;
+      var count = width < 768 ? 14 : 26;
       for (var i = 0; i < count; i++) {
         particles.push(createParticle());
       }
@@ -148,7 +155,7 @@
 
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(' + p.color + ', ' + p.alpha + ')';
+        ctx.fillStyle = 'rgba(255, 255, 255, ' + p.alpha + ')';
         ctx.fill();
       }
 

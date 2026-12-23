@@ -179,10 +179,108 @@
     });
   }
 
+  /* 5. Character Detail Sheet Modal (characters.html) */
+  function initCharacterModal() {
+    var modal = document.getElementById('char-modal');
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.character-card'));
+    if (!modal || !cards.length) return;
+
+    var imgEl = document.getElementById('char-modal-img');
+    var roleEl = document.getElementById('char-modal-role');
+    var nameEl = document.getElementById('char-modal-name');
+    var affEl = document.getElementById('char-modal-affiliation');
+    var persEl = document.getElementById('char-modal-personality');
+    var sigEl = document.getElementById('char-modal-significance');
+    var bioEl = document.getElementById('char-modal-bio');
+    var prevBtn = document.getElementById('char-prev-btn');
+    var nextBtn = document.getElementById('char-next-btn');
+    var currentIndex = 0;
+    var lastTrigger = null;
+
+    function populate(card) {
+      var portrait = card.querySelector('.character-portrait-img');
+      imgEl.src = portrait ? portrait.getAttribute('src') : '';
+      imgEl.alt = portrait ? portrait.getAttribute('alt') : '';
+      roleEl.textContent = card.getAttribute('data-role') || '';
+      nameEl.textContent = card.getAttribute('data-name') || '';
+      affEl.textContent = card.getAttribute('data-affiliation') || '';
+      persEl.textContent = card.getAttribute('data-personality') || '';
+      sigEl.textContent = card.getAttribute('data-significance') || '';
+      bioEl.textContent = card.getAttribute('data-bio') || '';
+    }
+
+    function openCard(index, trigger) {
+      currentIndex = (index + cards.length) % cards.length;
+      lastTrigger = trigger || cards[currentIndex];
+      populate(cards[currentIndex]);
+      modal.hidden = false;
+      document.body.classList.add('is-locked');
+      var closeBtn = modal.querySelector('.char-modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.classList.remove('is-locked');
+      if (lastTrigger && typeof lastTrigger.focus === 'function') {
+        lastTrigger.focus();
+      }
+    }
+
+    cards.forEach(function (card, idx) {
+      card.addEventListener('click', function () {
+        openCard(idx, card);
+      });
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+        populate(cards[currentIndex]);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        currentIndex = (currentIndex + 1) % cards.length;
+        populate(cards[currentIndex]);
+      });
+    }
+
+    modal.querySelectorAll('[data-close-char]').forEach(function (el) {
+      el.addEventListener('click', closeModal);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (modal.hidden) return;
+      if (event.key === 'Escape') closeModal();
+      if (event.key === 'ArrowLeft' && prevBtn) prevBtn.click();
+      if (event.key === 'ArrowRight' && nextBtn) nextBtn.click();
+    });
+  }
+
+  /* 6. Smooth Expandable Accordion (military.html & shared) */
+  function initAccordions() {
+    var triggers = document.querySelectorAll('.accordion-trigger');
+    if (!triggers.length) return;
+
+    triggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        var item = trigger.closest('.accordion-item');
+        if (!item) return;
+        var willOpen = !item.classList.contains('is-open');
+        item.classList.toggle('is-open', willOpen);
+        trigger.setAttribute('aria-expanded', String(willOpen));
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initTimelineProgress();
     initWallSchematic();
     initStaticFilters();
     initFolioViewer();
+    initCharacterModal();
+    initAccordions();
   });
 })();

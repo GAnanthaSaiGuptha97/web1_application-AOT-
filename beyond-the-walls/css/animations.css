@@ -1,14 +1,14 @@
 /* ==========================================================================
-   BEYOND THE WALLS — Cinematic Animations & Motion System
+   BEYOND THE WALLS — Phase 3 Fluid Motion & Page Transitions
+   Inspired by OxygenOS fluidity & Apple refined easing
    Respects prefers-reduced-motion
    ========================================================================== */
 
-/* Keyframes */
 @keyframes openRevealBlur {
   from {
     opacity: 0;
-    filter: blur(12px);
-    transform: translateY(18px);
+    filter: blur(10px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -20,7 +20,7 @@
 @keyframes openFadeUp {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -33,55 +33,25 @@
     transform: scale(1) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.09) translate3d(-0.8%, -0.8%, 0);
-  }
-}
-
-@keyframes fogDriftA {
-  0% {
-    transform: translate3d(-4%, 0, 0);
-    opacity: 0.24;
-  }
-  50% {
-    transform: translate3d(4%, -1.5%, 0);
-    opacity: 0.36;
-  }
-  100% {
-    transform: translate3d(-4%, 0, 0);
-    opacity: 0.24;
-  }
-}
-
-@keyframes fogDriftB {
-  0% {
-    transform: translate3d(5%, 1%, 0);
-    opacity: 0.16;
-  }
-  50% {
-    transform: translate3d(-5%, -1%, 0);
-    opacity: 0.28;
-  }
-  100% {
-    transform: translate3d(5%, 1%, 0);
-    opacity: 0.16;
+    transform: scale(1.06) translate3d(-0.5%, -0.5%, 0);
   }
 }
 
 @keyframes stemPulse {
   0%, 100% {
     transform: scaleY(0.75);
-    opacity: 0.45;
+    opacity: 0.55;
   }
   50% {
-    transform: scaleY(1.05);
-    opacity: 0.95;
+    transform: scaleY(1.08);
+    opacity: 1;
   }
 }
 
 @keyframes modalReveal {
   from {
     opacity: 0;
-    transform: translateY(14px) scale(0.985);
+    transform: translateY(18px) scale(0.975);
   }
   to {
     opacity: 1;
@@ -89,97 +59,88 @@
   }
 }
 
-/* Opening Gate Choreographed Entrance (Quick ~1.3s total) */
+@keyframes softDrift {
+  0%, 100% { transform: translate3d(-2%, 0, 0); }
+  50% { transform: translate3d(2%, -1%, 0); }
+}
+
+/* Opening Gate Choreographed Entrance */
 .anim-open-seal {
   opacity: 0;
-  animation: openFadeUp 0.7s var(--ease-cinematic) 0.08s forwards;
+  animation: openFadeUp 0.65s var(--ease-cinematic) 0.05s forwards;
 }
 
 .anim-open-kicker {
   opacity: 0;
-  animation: openFadeUp 0.65s var(--ease-cinematic) 0.2s forwards;
+  animation: openFadeUp 0.6s var(--ease-cinematic) 0.14s forwards;
 }
 
 .anim-open-title {
   opacity: 0;
-  animation: openRevealBlur 1s var(--ease-cinematic) 0.3s forwards;
+  animation: openRevealBlur 0.85s var(--ease-cinematic) 0.22s forwards;
 }
 
 .anim-open-subtitle {
   opacity: 0;
-  animation: openRevealBlur 0.85s var(--ease-cinematic) 0.58s forwards;
+  animation: openRevealBlur 0.75s var(--ease-cinematic) 0.42s forwards;
 }
 
 .anim-open-action {
   opacity: 0;
-  animation: openFadeUp 0.75s var(--ease-cinematic) 0.84s forwards;
+  animation: openFadeUp 0.65s var(--ease-cinematic) 0.6s forwards;
 }
 
 .anim-open-tagline {
   opacity: 0;
-  animation: openFadeUp 0.8s var(--ease-cinematic) 1s forwards;
+  animation: openFadeUp 0.7s var(--ease-cinematic) 0.74s forwards;
 }
 
-/* Hero Stagger Entrance (fires when opening gate is dismissed) */
+.opening-mist-1 {
+  animation: softDrift 18s ease-in-out infinite;
+}
+
+.opening-mist-2 {
+  animation: softDrift 24s ease-in-out infinite reverse;
+}
+
+/* Hero Stagger Entrance */
 .hero-stagger {
   opacity: 0;
-  filter: blur(8px);
   transform: translateY(22px);
   transition:
-    opacity 0.95s var(--ease-cinematic),
-    filter 0.95s var(--ease-cinematic),
-    transform 0.95s var(--ease-cinematic);
+    opacity 0.85s var(--ease-cinematic),
+    transform 0.85s var(--ease-cinematic);
 }
 
 body.is-entered .hero-stagger {
   opacity: 1;
-  filter: blur(0);
   transform: translateY(0);
 }
 
-body.is-entered .hero-stagger:nth-child(1) { transition-delay: 0.1s; }
-body.is-entered .hero-stagger:nth-child(2) { transition-delay: 0.24s; }
-body.is-entered .hero-stagger:nth-child(3) { transition-delay: 0.4s; }
-body.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.56s; }
+body.is-entered .hero-stagger:nth-child(1) { transition-delay: 0.08s; }
+body.is-entered .hero-stagger:nth-child(2) { transition-delay: 0.2s; }
+body.is-entered .hero-stagger:nth-child(3) { transition-delay: 0.34s; }
+body.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.46s; }
 
-/* Slow Background Zoom */
+/* Subtle Slow Background Zoom */
 .ken-burns-slow {
   animation: kenBurnsSlow 28s ease-in-out infinite alternate;
   will-change: transform;
 }
 
-/* Subtle Atmospheric Moving Fog Layers */
-.fog-layer {
-  position: absolute;
-  inset: -12% -18%;
-  z-index: 2;
-  pointer-events: none;
-  filter: blur(42px);
-}
-
-.fog-layer-1 {
-  background: radial-gradient(ellipse 60% 30% at 35% 78%, rgba(229, 224, 213, 0.16), transparent 72%);
-  animation: fogDriftA 22s ease-in-out infinite;
-}
-
-.fog-layer-2 {
-  background: radial-gradient(ellipse 55% 24% at 72% 62%, rgba(180, 154, 105, 0.1), transparent 70%);
-  animation: fogDriftB 28s ease-in-out infinite;
-}
-
-/* Scroll Indicator Animation */
+/* Scroll Indicator */
 .scroll-stem {
   transform-origin: top center;
-  animation: stemPulse 2.8s ease-in-out infinite;
+  animation: stemPulse 2.6s ease-in-out infinite;
 }
 
-/* Reusable Scroll-Triggered Reveal */
+/* Reusable Scroll-Triggered Reveal (with subtle stagger for grids) */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(28px);
+  transform: translateY(24px);
   transition:
-    opacity 0.9s var(--ease-cinematic),
-    transform 0.9s var(--ease-cinematic);
+    opacity 0.75s var(--ease-cinematic),
+    transform 0.75s var(--ease-cinematic);
 }
 
 .reveal-on-scroll.is-visible {
@@ -187,18 +148,18 @@ body.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.56s; }
   transform: translateY(0);
 }
 
-/* Subtle Modal Entrance */
+.reveal-stagger > *:nth-child(2) { transition-delay: 0.08s; }
+.reveal-stagger > *:nth-child(3) { transition-delay: 0.16s; }
+.reveal-stagger > *:nth-child(4) { transition-delay: 0.24s; }
+
+/* Modal Entrance */
 .dossier-modal:not([hidden]) .dossier-modal-panel {
-  animation: modalReveal 0.4s var(--ease-cinematic) both;
+  animation: modalReveal 0.36s var(--ease-fluid) both;
 }
 
-/* Subtle Opening Mist Breathing */
-.opening-mist-1 {
-  animation: fogDriftA 18s ease-in-out infinite;
-}
-
-.opening-mist-2 {
-  animation: fogDriftB 24s ease-in-out infinite;
+/* Page Load Entrance */
+.page-fade-in {
+  animation: openFadeUp 0.65s var(--ease-cinematic) both;
 }
 
 /* Reduced Motion Accessibility */
@@ -228,8 +189,7 @@ body.is-entered .hero-stagger:nth-child(4) { transition-delay: 0.56s; }
     transform: none !important;
   }
 
-  .atmosphere-canvas,
-  .fog-layer {
+  .atmosphere-canvas {
     display: none;
   }
 }

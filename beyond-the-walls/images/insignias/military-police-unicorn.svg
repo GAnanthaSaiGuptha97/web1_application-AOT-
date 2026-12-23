@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="mpTitle mpDesc">
+  <title id="mpTitle">Military Police Brigade Insignia</title>
+  <desc id="mpDesc">Heraldic military emblem featuring an ivory-silver unicorn profile inside a dark emerald-slate gothic shield bordered in muted gold.</desc>
+  <defs>
+    <linearGradient id="mpShield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#223027" />
+      <stop offset="55%" stop-color="#131B16" />
+      <stop offset="100%" stop-color="#0B0F0D" />
+    </linearGradient>
+    <linearGradient id="mpGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4BC8B" />
+      <stop offset="50%" stop-color="#B49A69" />
+      <stop offset="100%" stop-color="#6F5C3B" />
+    </linearGradient>
+    <linearGradient id="mpIvory" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F2EA" />
+      <stop offset="55%" stop-color="#DDD6C7" />
+      <stop offset="100%" stop-color="#A69F91" />
+    </linearGradient>
+    <filter id="mpShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <g filter="url(#mpShadow)">
+    <path d="M160 16 C113 16 66 25 34 36 L34 180 C34 268 92 332 160 366 C228 332 286 268 286 180 L286 36 C254 25 207 16 160 16 Z"
+          fill="none" stroke="url(#mpGold)" stroke-width="2.2" opacity="0.95" />
+    <path d="M160 28 C118 28 74 36 46 46 L46 178 C46 258 98 318 160 350 C222 318 274 258 274 178 L274 46 C246 36 202 28 160 28 Z"
+          fill="url(#mpShield)" stroke="#334237" stroke-width="1.4" />
+
+    <!-- Subtle Vertical Archival Guide -->
+    <line x1="160" y1="48" x2="160" y2="330" stroke="#B49A69" stroke-width="0.6" opacity="0.16" />
+    <path d="M92 64 L160 46 L228 64" fill="none" stroke="url(#mpGold)" stroke-width="1" opacity="0.5" />
+
+    <!-- Heraldic Unicorn Horn & Profile -->
+    <g fill="url(#mpIvory)" stroke="#141816" stroke-width="1.6" stroke-linejoin="round">
+      <!-- Spiral Horn -->
+      <path d="M148 122 L92 66 L158 112 Z" fill="url(#mpGold)" />
+      <!-- Neck, Head, Mane -->
+      <path d="M188 282 C192 252 198 228 214 214 C202 204 202 192 214 184 C200 176 202 162 214 152 C198 148 190 138 190 124 L176 114 L170 96 L158 114 C146 114 134 122 128 134 L106 168 C102 176 108 184 118 184 L138 178 C142 194 140 206 130 218 C118 232 106 250 98 272 C128 288 160 294 188 282 Z" />
+      <!-- Inner Ear & Eye Accent -->
+      <circle cx="144" cy="146" r="3.2" fill="#18201B" stroke="none" />
+      <path d="M168 134 C178 152 178 182 166 208 C178 220 182 246 176 268" fill="none" stroke="#9E9789" stroke-width="1.6" />
+      <path d="M114 172 L124 170" fill="none" stroke="#18201B" stroke-width="1.4" />
+    </g>
+
+    <path d="M126 306 L160 324 L194 306" fill="none" stroke="url(#mpGold)" stroke-width="1.2" opacity="0.75" />
+    <circle cx="160" cy="301" r="2.2" fill="#B49A69" opacity="0.8" />
+  </g>
+</svg>

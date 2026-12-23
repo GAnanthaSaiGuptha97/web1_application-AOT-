@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img" aria-label="LEVI ACKERMAN archival portrait placeholder">
+  <defs>
+    <radialGradient id="cpBg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F1F3F1"/>
+      <stop offset="100%" stop-color="#E8E4DB"/>
+    </radialGradient>
+    <pattern id="cpGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L0 0 0 28" fill="none" stroke="#171717" stroke-width="0.35" opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="420" height="560" fill="url(#cpBg)"/>
+  <rect width="420" height="560" fill="url(#cpGrid)"/>
+
+  <!-- Editorial Double Frame -->
+  <rect x="18" y="18" width="384" height="524" rx="4" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <rect x="26" y="26" width="368" height="508" rx="2" fill="none" stroke="#2C352E" stroke-width="0.6" opacity="0.35"/>
+
+  <!-- Top Dossier Strip -->
+  <text x="44" y="54" fill="#2C352E" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="2.2">FILE P-04</text>
+  <text x="376" y="54" text-anchor="end" fill="#8B8982" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="1.6">DOSSIER PLATE</text>
+
+  <!-- Central Arch Frame -->
+  <path d="M110 318 L110 220 C110 156 155 112 210 112 C265 112 310 156 310 220 L310 318" fill="none" stroke="#2C352E" stroke-width="1.2" opacity="0.45"/>
+  <circle cx="210" cy="222" r="78" fill="#FFFFFF" fill-opacity="0.72" stroke="#D5D0C5" stroke-width="0.9"/>
+  <circle cx="210" cy="222" r="69" fill="none" stroke="#2C352E" stroke-width="0.7" stroke-dasharray="3 5" opacity="0.55"/>
+
+  <!-- Classical Monogram -->
+  <text x="210" y="242" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="56" font-weight="500" letter-spacing="6">LA</text>
+
+  <!-- Subtle Horizontal Rule & Diamond -->
+  <line x1="94" y1="348" x2="196" y2="348" stroke="#D5D0C5" stroke-width="1"/>
+  <polygon points="210,342 216,348 210,354 204,348" fill="#2C352E"/>
+  <line x1="224" y1="348" x2="326" y2="348" stroke="#D5D0C5" stroke-width="1"/>
+
+  <!-- Name & Affiliation -->
+  <text x="210" y="388" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="16" font-weight="600" letter-spacing="2.8">LEVI ACKERMAN</text>
+  <text x="210" y="412" text-anchor="middle" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="500" letter-spacing="2">CAPTAIN • SPECIAL OPS</text>
+
+  <!-- Honest Placeholder Identification Badge -->
+  <rect x="86" y="458" width="248" height="32" rx="16" fill="#FFFFFF" stroke="#D5D0C5" stroke-width="0.9"/>
+  <text x="210" y="478" text-anchor="middle" fill="#8B8982" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.8">PORTRAIT PLACEHOLDER</text>
+</svg>

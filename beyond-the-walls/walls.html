@@ -17,9 +17,8 @@
 </head>
 <body class="is-entered">
   <div class="film-grain" aria-hidden="true"></div>
-  <div class="vignette-frame" aria-hidden="true"></div>
 
-  <header id="site-header" class="site-header is-scrolled">
+  <header id="site-header" class="site-header">
     <div class="nav-container">
       <a href="index.html" class="brand-logo" aria-label="Beyond the Walls Home">
         <img src="images/insignias/wings-of-freedom.svg" alt="" width="24" height="28" class="brand-emblem" />
@@ -32,8 +31,8 @@
           <li><a href="history.html" class="nav-link">HISTORY</a></li>
           <li><a href="walls.html" class="nav-link is-active" aria-current="page">WALLS</a></li>
           <li><a href="titans.html" class="nav-link">TITANS</a></li>
-          <li><a href="index.html#characters" class="nav-link">CHARACTERS</a></li>
-          <li><a href="index.html#military" class="nav-link">MILITARY</a></li>
+          <li><a href="characters.html" class="nav-link">CHARACTERS</a></li>
+          <li><a href="military.html" class="nav-link">MILITARY</a></li>
           <li><a href="archives.html" class="nav-link">ARCHIVES</a></li>
         </ul>
       </nav>
@@ -51,8 +50,8 @@
       <li><a href="history.html" class="mobile-nav-link"><span class="mobile-index">02</span>HISTORY</a></li>
       <li><a href="walls.html" class="mobile-nav-link"><span class="mobile-index">03</span>WALLS</a></li>
       <li><a href="titans.html" class="mobile-nav-link"><span class="mobile-index">04</span>TITANS</a></li>
-      <li><a href="index.html#characters" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
-      <li><a href="index.html#military" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
+      <li><a href="characters.html" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
+      <li><a href="military.html" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
       <li><a href="archives.html" class="mobile-nav-link"><span class="mobile-index">07</span>ARCHIVES</a></li>
     </ul>
     <p class="mobile-nav-footer">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
@@ -111,70 +110,70 @@
               <title id="inlineMapTitle">Concentric Schematic Map of the Three Walls</title>
               <desc id="inlineMapDesc">Interactive drafting schematic showing Wall Maria, Wall Rose, and Wall Sina with major cardinal districts including Shiganshina, Trost, and Stohess.</desc>
               <defs>
-                <radialGradient id="mapGlowInline" cx="50%" cy="50%" r="52%">
-                  <stop offset="0%" stop-color="#1E2025" />
-                  <stop offset="70%" stop-color="#101216" />
-                  <stop offset="100%" stop-color="#090A0D" />
+                <radialGradient id="mapGlowInline" cx="50%" cy="50%" r="54%">
+                  <stop offset="0%" stop-color="#FFFFFF" />
+                  <stop offset="70%" stop-color="#F7F6F2" />
+                  <stop offset="100%" stop-color="#ECEAE2" />
                 </radialGradient>
                 <pattern id="gridPatInline" width="34" height="34" patternUnits="userSpaceOnUse">
-                  <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#B49A69" stroke-width="0.35" opacity="0.14" />
+                  <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#171717" stroke-width="0.4" opacity="0.06" />
                 </pattern>
               </defs>
 
               <rect width="680" height="680" fill="url(#mapGlowInline)" />
               <rect width="680" height="680" fill="url(#gridPatInline)" />
-              <rect x="18" y="18" width="644" height="644" fill="none" stroke="#B49A69" stroke-width="0.9" opacity="0.45" />
-              <rect x="24" y="24" width="632" height="632" fill="none" stroke="#E5E0D5" stroke-width="0.4" opacity="0.16" />
-              <line x1="340" y1="36" x2="340" y2="644" stroke="#B49A69" stroke-width="0.55" stroke-dasharray="5 6" opacity="0.32" />
-              <line x1="36" y1="340" x2="644" y2="340" stroke="#B49A69" stroke-width="0.55" stroke-dasharray="5 6" opacity="0.32" />
+              <rect x="18" y="18" width="644" height="644" fill="none" stroke="#D5D0C5" stroke-width="1.2" />
+              <rect x="24" y="24" width="632" height="632" fill="none" stroke="#E8E5DE" stroke-width="0.7" />
+              <line x1="340" y1="36" x2="340" y2="644" stroke="#8B8982" stroke-width="0.6" stroke-dasharray="5 6" opacity="0.45" />
+              <line x1="36" y1="340" x2="644" y2="340" stroke="#8B8982" stroke-width="0.6" stroke-dasharray="5 6" opacity="0.45" />
 
-              <text x="40" y="48" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="9.5" letter-spacing="2.8" opacity="0.82">PARADIS INTERIOR SURVEY // REF. 845-M</text>
-              <text x="640" y="48" text-anchor="end" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="2.2">SCALE: SCHEMATIC</text>
-              <text x="340" y="68" text-anchor="middle" fill="#B49A69" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="2">N</text>
-              <text x="340" y="622" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">S</text>
-              <text x="626" y="344" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">E</text>
-              <text x="54" y="344" text-anchor="middle" fill="#92918B" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">W</text>
+              <text x="40" y="48" fill="#A52A32" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.4">PARADIS INTERIOR SURVEY // REF. 845-M</text>
+              <text x="640" y="48" text-anchor="end" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="2">SCALE: SCHEMATIC</text>
+              <text x="340" y="68" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="600" letter-spacing="2">N</text>
+              <text x="340" y="622" text-anchor="middle" fill="#686868" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">S</text>
+              <text x="626" y="344" text-anchor="middle" fill="#686868" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">E</text>
+              <text x="54" y="344" text-anchor="middle" fill="#686868" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="2">W</text>
 
               <g class="schematic-ring-group" data-ring="maria">
-                <circle cx="340" cy="340" r="240" fill="rgba(158, 27, 34, 0.05)" stroke="#9E1B22" stroke-width="3" />
-                <circle cx="340" cy="340" r="233" fill="none" stroke="#9E1B22" stroke-width="0.6" stroke-dasharray="4 5" opacity="0.6" />
-                <circle cx="340" cy="580" r="18" fill="#151719" stroke="#D9464E" stroke-width="2" />
-                <text x="340" y="553" text-anchor="middle" fill="#E3A0A3" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1.8">SHIGANSHINA (BREACHED 845)</text>
-                <circle cx="340" cy="100" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
-                <circle cx="100" cy="340" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
-                <circle cx="580" cy="340" r="14" fill="#151719" stroke="#9E1B22" stroke-width="1.4" />
-                <text x="340" y="138" text-anchor="middle" fill="#E5E0D5" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="3.5">WALL MARIA</text>
-                <text x="340" y="153" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8.5" letter-spacing="2">RADIUS ~480 KM</text>
+                <circle cx="340" cy="340" r="240" fill="rgba(165, 42, 50, 0.04)" stroke="#A52A32" stroke-width="3" />
+                <circle cx="340" cy="340" r="233" fill="none" stroke="#A52A32" stroke-width="0.7" stroke-dasharray="4 5" opacity="0.55" />
+                <circle cx="340" cy="580" r="18" fill="#FFFFFF" stroke="#A52A32" stroke-width="2.2" />
+                <text x="340" y="553" text-anchor="middle" fill="#A52A32" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.6">SHIGANSHINA (BREACHED 845)</text>
+                <circle cx="340" cy="100" r="13" fill="#FFFFFF" stroke="#A52A32" stroke-width="1.5" />
+                <circle cx="100" cy="340" r="13" fill="#FFFFFF" stroke="#A52A32" stroke-width="1.5" />
+                <circle cx="580" cy="340" r="13" fill="#FFFFFF" stroke="#A52A32" stroke-width="1.5" />
+                <text x="340" y="138" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="600" letter-spacing="3.2">WALL MARIA</text>
+                <text x="340" y="153" text-anchor="middle" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="8.5" letter-spacing="1.8">RADIUS ~480 KM</text>
               </g>
 
               <g class="schematic-ring-group" data-ring="rose">
-                <circle cx="340" cy="340" r="172" fill="rgba(52, 60, 50, 0.14)" stroke="#8CA288" stroke-width="2.6" />
-                <circle cx="340" cy="340" r="165" fill="none" stroke="#8CA288" stroke-width="0.55" stroke-dasharray="3 5" opacity="0.55" />
-                <circle cx="340" cy="512" r="14" fill="#151719" stroke="#8CA288" stroke-width="1.6" />
-                <text x="340" y="489" text-anchor="middle" fill="#CBD5C9" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1.8">TROST DISTRICT</text>
-                <circle cx="340" cy="168" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
-                <circle cx="168" cy="340" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
-                <circle cx="512" cy="340" r="12" fill="#151719" stroke="#8CA288" stroke-width="1.3" />
-                <text x="340" y="210" text-anchor="middle" fill="#E5E0D5" font-family="Cinzel, Georgia, serif" font-size="12.5" letter-spacing="3">WALL ROSE</text>
-                <text x="340" y="224" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="2">RADIUS ~380 KM</text>
+                <circle cx="340" cy="340" r="172" fill="rgba(115, 123, 91, 0.08)" stroke="#737B5B" stroke-width="2.6" />
+                <circle cx="340" cy="340" r="165" fill="none" stroke="#737B5B" stroke-width="0.6" stroke-dasharray="3 5" opacity="0.6" />
+                <circle cx="340" cy="512" r="14" fill="#FFFFFF" stroke="#737B5B" stroke-width="1.8" />
+                <text x="340" y="489" text-anchor="middle" fill="#545B42" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.6">TROST DISTRICT</text>
+                <circle cx="340" cy="168" r="11" fill="#FFFFFF" stroke="#737B5B" stroke-width="1.4" />
+                <circle cx="168" cy="340" r="11" fill="#FFFFFF" stroke="#737B5B" stroke-width="1.4" />
+                <circle cx="512" cy="340" r="11" fill="#FFFFFF" stroke="#737B5B" stroke-width="1.4" />
+                <text x="340" y="210" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="12.5" font-weight="600" letter-spacing="2.8">WALL ROSE</text>
+                <text x="340" y="224" text-anchor="middle" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="1.8">RADIUS ~380 KM</text>
               </g>
 
               <g class="schematic-ring-group" data-ring="sina">
-                <circle cx="340" cy="340" r="104" fill="rgba(180, 154, 105, 0.12)" stroke="#B49A69" stroke-width="2.6" />
-                <circle cx="340" cy="340" r="97" fill="none" stroke="#B49A69" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.65" />
-                <circle cx="444" cy="340" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.5" />
-                <text x="444" y="320" text-anchor="middle" fill="#D8C398" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="1.4">STOHESS</text>
-                <circle cx="340" cy="236" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
-                <circle cx="340" cy="444" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
-                <circle cx="236" cy="340" r="10" fill="#151719" stroke="#B49A69" stroke-width="1.3" />
-                <text x="340" y="330" text-anchor="middle" fill="#F2ECE0" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="3.5">WALL SINA</text>
-                <text x="340" y="348" text-anchor="middle" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="2">ROYAL CAPITAL: MITRAS</text>
-                <text x="340" y="363" text-anchor="middle" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="7.5" letter-spacing="1.8">RADIUS ~250 KM</text>
-                <circle cx="340" cy="340" r="4" fill="#B49A69" />
+                <circle cx="340" cy="340" r="104" fill="rgba(23, 23, 23, 0.04)" stroke="#171717" stroke-width="2.4" />
+                <circle cx="340" cy="340" r="97" fill="none" stroke="#171717" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.45" />
+                <circle cx="444" cy="340" r="10" fill="#FFFFFF" stroke="#171717" stroke-width="1.6" />
+                <text x="444" y="320" text-anchor="middle" fill="#171717" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="600" letter-spacing="1.4">STOHESS</text>
+                <circle cx="340" cy="236" r="10" fill="#FFFFFF" stroke="#171717" stroke-width="1.3" />
+                <circle cx="340" cy="444" r="10" fill="#FFFFFF" stroke="#171717" stroke-width="1.3" />
+                <circle cx="236" cy="340" r="10" fill="#FFFFFF" stroke="#171717" stroke-width="1.3" />
+                <text x="340" y="330" text-anchor="middle" fill="#171717" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="600" letter-spacing="3.2">WALL SINA</text>
+                <text x="340" y="348" text-anchor="middle" fill="#A52A32" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="600" letter-spacing="1.8">ROYAL CAPITAL: MITRAS</text>
+                <text x="340" y="363" text-anchor="middle" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="7.5" letter-spacing="1.6">RADIUS ~250 KM</text>
+                <circle cx="340" cy="340" r="4" fill="#171717" />
               </g>
 
-              <text x="40" y="644" fill="#92918B" font-family="Inter, Arial, sans-serif" font-size="8.2" letter-spacing="1.8">MARIA → ROSE: ~100 KM   •   ROSE → SINA: ~130 KM   •   WALL HEIGHT: ~50 M</text>
-              <text x="640" y="644" text-anchor="end" fill="#B49A69" font-family="Inter, Arial, sans-serif" font-size="8.2" letter-spacing="1.8">ARCHIVE SCHEMATIC</text>
+              <text x="40" y="644" fill="#686868" font-family="Inter, Arial, sans-serif" font-size="8.2" letter-spacing="1.6">MARIA → ROSE: ~100 KM   •   ROSE → SINA: ~130 KM   •   WALL HEIGHT: ~50 M</text>
+              <text x="640" y="644" text-anchor="end" fill="#171717" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="1.6">ARCHIVE SCHEMATIC</text>
             </svg>
           </div>
 
@@ -207,8 +206,8 @@
               </div>
               <p>Innermost sanctuary enclosing Stohess, Mitras, the monarchy, and the Military Police.</p>
             </button>
-            <p style="margin-top: 0.5rem; font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.18em; color: var(--text-muted);">
-              STANDALONE ASSET: <a href="images/historical/walls-schematic.svg" style="color: var(--muted-gold); text-decoration: underline;">walls-schematic.svg</a>
+            <p style="margin-top: 0.5rem; font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.16em; color: var(--text-muted);">
+              STANDALONE ASSET: <a href="images/historical/walls-schematic.svg" style="color: var(--accent-primary); text-decoration: underline;">walls-schematic.svg</a>
             </p>
           </div>
         </div>
@@ -227,7 +226,7 @@
           />
           <div class="walls-visual-caption">
             <span>FIG. WM-01 // OUTER GATE SHIGANSHINA</span>
-            <span style="color: #D9464E;">BREACHED &bull; YEAR 845</span>
+            <span style="color: #A52A32;">BREACHED &bull; YEAR 845</span>
           </div>
         </div>
 
@@ -260,7 +259,7 @@
           />
           <div class="walls-visual-caption">
             <span>FIG. WR-02 // SECOND SANCTUARY RING</span>
-            <span style="color: #8CA288;">ACTIVE DEFENSE LINE</span>
+            <span style="color: #545B42;">ACTIVE DEFENSE LINE</span>
           </div>
         </div>
 
@@ -292,7 +291,7 @@
           />
           <div class="walls-visual-caption">
             <span>FIG. WS-03 // INNER CITADEL &amp; CAPITAL</span>
-            <span style="color: var(--muted-gold);">RESTRICTED JURISDICTION</span>
+            <span style="color: #686868;">RESTRICTED JURISDICTION</span>
           </div>
         </div>
 
@@ -341,7 +340,7 @@
                 <td>~50 m</td>
                 <td>Shiganshina</td>
                 <td>Frontline / Garrison &amp; Survey Staging</td>
-                <td style="color: #E3565D;">Breached (845)</td>
+                <td style="color: #A52A32; font-weight: 600;">Breached (845)</td>
               </tr>
               <tr>
                 <th scope="row">WALL ROSE</th>
@@ -349,7 +348,7 @@
                 <td>~50 m</td>
                 <td>Trost</td>
                 <td>Garrison Regiment Defense</td>
-                <td style="color: #8CA288;">Intact / Active</td>
+                <td style="color: #545B42; font-weight: 600;">Intact / Active</td>
               </tr>
               <tr>
                 <th scope="row">WALL SINA</th>
@@ -357,7 +356,7 @@
                 <td>~50 m</td>
                 <td>Stohess / Mitras</td>
                 <td>Military Police &amp; Royal Crown</td>
-                <td style="color: var(--muted-gold);">Restricted Inner Ring</td>
+                <td style="color: #171717; font-weight: 600;">Restricted Inner Ring</td>
               </tr>
             </tbody>
           </table>
@@ -393,8 +392,8 @@
         <a href="history.html">HISTORY</a>
         <a href="walls.html">WALLS</a>
         <a href="titans.html">TITANS</a>
-        <a href="index.html#characters">CHARACTERS</a>
-        <a href="index.html#military">MILITARY</a>
+        <a href="characters.html">CHARACTERS</a>
+        <a href="military.html">MILITARY</a>
         <a href="archives.html">ARCHIVES</a>
       </nav>
 

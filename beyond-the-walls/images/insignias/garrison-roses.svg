@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="garrisonTitle garrisonDesc">
+  <title id="garrisonTitle">Garrison Regiment Insignia</title>
+  <desc id="garrisonDesc">Heraldic military emblem featuring twin crimson roses crossed over a dark gothic shield bordered in muted gold.</desc>
+  <defs>
+    <linearGradient id="gShield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22201E" />
+      <stop offset="60%" stop-color="#141312" />
+      <stop offset="100%" stop-color="#0B0A09" />
+    </linearGradient>
+    <linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4BC8B" />
+      <stop offset="50%" stop-color="#B49A69" />
+      <stop offset="100%" stop-color="#6F5C3B" />
+    </linearGradient>
+    <linearGradient id="gRose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9424B" />
+      <stop offset="55%" stop-color="#A52A32" />
+      <stop offset="100%" stop-color="#6B141A" />
+    </linearGradient>
+    <filter id="gShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <g filter="url(#gShadow)">
+    <path d="M160 16 C113 16 66 25 34 36 L34 180 C34 268 92 332 160 366 C228 332 286 268 286 180 L286 36 C254 25 207 16 160 16 Z"
+          fill="none" stroke="url(#gGold)" stroke-width="2.2" opacity="0.95" />
+    <path d="M160 28 C118 28 74 36 46 46 L46 178 C46 258 98 318 160 350 C222 318 274 258 274 178 L274 46 C246 36 202 28 160 28 Z"
+          fill="url(#gShield)" stroke="#3D3832" stroke-width="1.4" />
+
+    <!-- Subtle Archival Crosshair -->
+    <line x1="160" y1="48" x2="160" y2="330" stroke="#B49A69" stroke-width="0.6" opacity="0.18" />
+    <path d="M92 64 L160 46 L228 64" fill="none" stroke="url(#gGold)" stroke-width="1" opacity="0.5" />
+
+    <!-- Crossed Briar Stems & Leaves -->
+    <g stroke="#737B5B" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <path d="M108 266 C138 228 178 190 212 142" />
+      <path d="M212 266 C182 228 142 190 108 142" />
+    </g>
+    <g fill="#5B6346" stroke="#2D3222" stroke-width="1">
+      <path d="M126 232 C108 224 98 210 104 198 C122 204 134 216 126 232 Z" />
+      <path d="M194 232 C212 224 222 210 216 198 C198 204 186 216 194 232 Z" />
+      <path d="M136 184 C118 178 106 164 114 150 C130 156 140 168 136 184 Z" />
+      <path d="M184 184 C202 178 214 164 206 150 C190 156 180 168 184 184 Z" />
+    </g>
+
+    <!-- Left Crimson Rose -->
+    <g transform="translate(114, 134)">
+      <circle r="34" fill="url(#gRose)" stroke="#151312" stroke-width="1.4" />
+      <path d="M-18 -8 C-26 -24 -4 -30 8 -18 C22 -24 30 -2 18 10 C22 24 0 30 -12 18 C-26 22 -30 2 -18 -8 Z"
+            fill="#B5313A" stroke="#531016" stroke-width="1.1" />
+      <path d="M-10 -4 C-14 -14 -2 -16 4 -10 C12 -14 16 -2 10 6 C12 14 0 16 -6 10 C-14 12 -16 2 -10 -4 Z"
+            fill="#D44E57" opacity="0.88" />
+      <circle r="4.5" fill="#5A1015" />
+    </g>
+
+    <!-- Right Crimson Rose -->
+    <g transform="translate(206, 134)">
+      <circle r="34" fill="url(#gRose)" stroke="#151312" stroke-width="1.4" />
+      <path d="M-18 -8 C-26 -24 -4 -30 8 -18 C22 -24 30 -2 18 10 C22 24 0 30 -12 18 C-26 22 -30 2 -18 -8 Z"
+            fill="#B5313A" stroke="#531016" stroke-width="1.1" />
+      <path d="M-10 -4 C-14 -14 -2 -16 4 -10 C12 -14 16 -2 10 6 C12 14 0 16 -6 10 C-14 12 -16 2 -10 -4 Z"
+            fill="#D44E57" opacity="0.88" />
+      <circle r="4.5" fill="#5A1015" />
+    </g>
+
+    <!-- Central Emblem Diamond -->
+    <polygon points="160,188 172,202 160,216 148,202" fill="url(#gGold)" stroke="#141312" stroke-width="1.2" />
+    <path d="M126 306 L160 324 L194 306" fill="none" stroke="url(#gGold)" stroke-width="1.2" opacity="0.75" />
+    <circle cx="160" cy="301" r="2.2" fill="#B49A69" opacity="0.8" />
+  </g>
+</svg>

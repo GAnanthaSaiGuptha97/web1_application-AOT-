@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The People Behind Humanity's Fight — Complete personnel dossiers for key figures of Attack on Titan." />
+  <title>Characters Archive — BEYOND THE WALLS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/archives.css" />
+  <link rel="icon" type="image/svg+xml" href="images/insignias/wings-of-freedom.svg" />
+</head>
+<body class="is-entered">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Beyond the Walls Home">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="24" height="28" class="brand-emblem" />
+        <span class="brand-text">BEYOND THE WALLS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">HOME</a></li>
+          <li><a href="history.html" class="nav-link">HISTORY</a></li>
+          <li><a href="walls.html" class="nav-link">WALLS</a></li>
+          <li><a href="titans.html" class="nav-link">TITANS</a></li>
+          <li><a href="characters.html" class="nav-link is-active" aria-current="page">CHARACTERS</a></li>
+          <li><a href="military.html" class="nav-link">MILITARY</a></li>
+          <li><a href="archives.html" class="nav-link">ARCHIVES</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="mobile-index">01</span>HOME</a></li>
+      <li><a href="history.html" class="mobile-nav-link"><span class="mobile-index">02</span>HISTORY</a></li>
+      <li><a href="walls.html" class="mobile-nav-link"><span class="mobile-index">03</span>WALLS</a></li>
+      <li><a href="titans.html" class="mobile-nav-link"><span class="mobile-index">04</span>TITANS</a></li>
+      <li><a href="characters.html" class="mobile-nav-link"><span class="mobile-index">05</span>CHARACTERS</a></li>
+      <li><a href="military.html" class="mobile-nav-link"><span class="mobile-index">06</span>MILITARY</a></li>
+      <li><a href="archives.html" class="mobile-nav-link"><span class="mobile-index">07</span>ARCHIVES</a></li>
+    </ul>
+    <p class="mobile-nav-footer">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+  </nav>
+
+  <main id="main-content" class="page-fade-in">
+    <!-- Hero Banner -->
+    <section class="archive-hero" aria-labelledby="characters-page-title">
+      <div class="archive-hero-media" data-parallax="0.16">
+        <img
+          src="images/backgrounds/survey-corps.jpg"
+          alt="Hooded Survey Corps riders silhouetted across an open storm-lit plain beneath brooding clouds"
+          class="archive-hero-img ken-burns-slow"
+        />
+      </div>
+      <div class="archive-hero-overlay" aria-hidden="true"></div>
+
+      <div class="container archive-hero-inner">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="index.html">ARCHIVE HOME</a>
+          <span class="breadcrumb-sep">/</span>
+          <span>VOLUME IV &mdash; PERSONNEL</span>
+        </nav>
+        <p class="section-eyebrow">PERSONNEL FILES // SERVICE DOSSIERS</p>
+        <h1 id="characters-page-title" class="archive-hero-title">
+          THE PEOPLE BEHIND<br />HUMANITY&rsquo;S FIGHT
+        </h1>
+        <p class="archive-hero-sub">
+          Soldiers, strategists, sovereigns, and witnesses whose choices turned fear into defiance &mdash; shaping every turning point inside and beyond the Walls.
+        </p>
+        <div class="archive-hero-meta">
+          <span>DOSSIERS FILED: <strong>10 PERSONNEL RECORDS</strong></span>
+          <span>ACCESS: <strong>OPEN ARCHIVE EDITION</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="notice-strip">
+      <div class="container notice-strip-inner">
+        <span class="notice-strip-alert">
+          <span class="notice-dot" aria-hidden="true"></span>
+          PORTRAIT NOTE &mdash; ARCHIVAL MONOGRAM PLACEHOLDERS ACTIVE
+        </span>
+        <span class="notice-strip-note">Clearly marked dossier plates are displayed in place of character portraits while raster portrait generation quota resets.</span>
+      </div>
+    </div>
+
+    <!-- Filter Controls + Editorial Gallery -->
+    <section class="characters-section" aria-label="Character Personnel Gallery">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-group" data-filter-group data-filter-target=".character-card" role="group" aria-label="Filter by Affiliation">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">ALL PERSONNEL (10)</button>
+            <button type="button" class="filter-btn" data-filter="command" aria-pressed="false">COMMAND &amp; VETERANS (3)</button>
+            <button type="button" class="filter-btn" data-filter="cadet" aria-pressed="false">104TH CADET CORPS (5)</button>
+            <button type="button" class="filter-btn" data-filter="special" aria-pressed="false">ROYAL &amp; WARRIOR (2)</button>
+          </div>
+          <span style="font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.16em; color: var(--text-muted);">
+            SELECT ANY DOSSIER TO INSPECT
+          </span>
+        </div>
+
+        <div class="character-grid reveal-stagger">
+          <!-- 1. Eren Yeager -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="cadet"
+            data-name="Eren Yeager"
+            data-role="Scout Soldier &bull; Attack &amp; Founding Titan Inheritor"
+            data-affiliation="Survey Corps (104th Cadet Corps, 5th Rank)"
+            data-personality="Relentlessly driven, idealistic, and fierce in defense of personal liberty. His anger toward confinement transforms over time into stark, unwavering resolve."
+            data-significance="Became humanity's decisive catalyst during the reclamation of Trost District and the focal point of Paradis's struggle for freedom against the outside world."
+            data-bio="Born in Shiganshina District, Eren swore to eradicate every Titan after witnessing the fall of Wall Maria in Year 845. Inheriting the Attack and Founding Titans from his father, Grisha Yeager, he led humanity's first steps toward uncovering the truth concealed in his family's basement.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/eren-yeager.svg" alt="Eren Yeager archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">SURVEY CORPS</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">104th Cadet &bull; Vanguard</p>
+              <h2 class="character-name">Eren Yeager</h2>
+              <p class="character-excerpt">Shiganshina survivor whose vow for freedom reshaped the fate of both Paradis and the world beyond the sea.</p>
+            </div>
+          </button>
+
+          <!-- 2. Mikasa Ackerman -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="cadet"
+            data-name="Mikasa Ackerman"
+            data-role="Elite Field Soldier &bull; Ackerman Bloodline"
+            data-affiliation="Survey Corps (104th Cadet Corps, 1st Rank)"
+            data-personality="Composed, observant, and fiercely loyal beneath a quiet exterior. Her restraint conceals immense emotional depth forged through repeated loss."
+            data-significance="Widely regarded as worth a hundred ordinary soldiers, Mikasa repeatedly safeguarded crucial operations and anchored the Survey Corps during its deadliest engagements."
+            data-bio="Taken in by the Yeager family after a childhood tragedy, Mikasa graduated first in her class from the 104th Cadet Corps. Unmatched with vertical maneuvering gear, she followed Eren into the Survey Corps to protect the only home she had left.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/mikasa-ackerman.svg" alt="Mikasa Ackerman archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">SURVEY CORPS</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">104th Cadet &bull; 1st Rank</p>
+              <h2 class="character-name">Mikasa Ackerman</h2>
+              <p class="character-excerpt">A quiet prodigy whose unmatched blade work shielded humanity's fragile vanguard across every front.</p>
+            </div>
+          </button>
+
+          <!-- 3. Armin Arlert -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="cadet"
+            data-name="Armin Arlert"
+            data-role="Chief Strategist &bull; Later 15th Commander"
+            data-affiliation="Survey Corps (104th Cadet Corps)"
+            data-personality="Thoughtful, empathetic, and haunted by self-doubt, yet capable of extraordinary clarity and courage under impossible tactical pressure."
+            data-significance="Deduced the identities of infiltrated Warriors, engineered the reclamation of Trost and Shiganshina, and carried humanity's longing for peace beyond the Walls."
+            data-bio="Growing up in Shiganshina with a forbidden book about the ocean, Armin lacked physical strength but possessed rare deductive genius. He inspired Eren's dream of seeing the outer world and ultimately inherited the Colossal Titan at Shiganshina.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/armin-arlert.svg" alt="Armin Arlert archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">SURVEY CORPS</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Strategist &bull; Colossal Inheritor</p>
+              <h2 class="character-name">Armin Arlert</h2>
+              <p class="character-excerpt">The mind behind humanity's boldest victories, guided by a forbidden dream of the endless ocean.</p>
+            </div>
+          </button>
+
+          <!-- 4. Levi Ackerman -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="command"
+            data-name="Levi Ackerman"
+            data-role="Squad Captain &bull; Humanity's Strongest Soldier"
+            data-affiliation="Survey Corps (Special Operations Squad)"
+            data-personality="Stoic, blunt, and exacting in discipline, hiding deep compassion for his fallen comrades beneath dry humor and obsessive neatness."
+            data-significance="Neutralized threats no other soldier could confront — including single-handedly overwhelming the Beast Titan in Shiganshina — while preserving morale across impossible losses."
+            data-bio="Raised amid the poverty of Wall Sina's Underground, Levi was recruited into the Survey Corps by Erwin Smith. Leading the elite Special Operations Squad, he became the regiment's decisive sword and most trusted protector.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/levi-ackerman.svg" alt="Levi Ackerman archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">CAPTAIN</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Special Operations Captain</p>
+              <h2 class="character-name">Levi Ackerman</h2>
+              <p class="character-excerpt">Humanity's strongest soldier, forged in the Underground and bound to carry every fallen comrade's promise.</p>
+            </div>
+          </button>
+
+          <!-- 5. Erwin Smith -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="command"
+            data-name="Erwin Smith"
+            data-role="13th Commander of the Survey Corps"
+            data-affiliation="Survey Corps (High Command)"
+            data-personality="Charismatic, calculating, and visionary. Capable of making ruthless gambles for survival while secretly yearning to prove his father's silenced historical theory."
+            data-significance="Revolutionized outer-wall survival with the Long-Distance Enemy Scouting Formation, led the peaceful coup against the false monarchy, and sacrificed his life at Shiganshina so humanity could reach the basement."
+            data-bio="Haunted since boyhood by the Interior Police's execution of his teacher father, Erwin turned curiosity into unshakable command. Under his leadership, the Survey Corps evolved from a ridiculed regiment into the instrument that exposed the truth of the Walls.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/erwin-smith.svg" alt="Erwin Smith archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">COMMANDER</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">13th Commander</p>
+              <h2 class="character-name">Erwin Smith</h2>
+              <p class="character-excerpt">The architect of the Survey Corps' gambits, leading the charge toward truth at unimaginable cost.</p>
+            </div>
+          </button>
+
+          <!-- 6. Hange Zoe -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="command"
+            data-name="Hange Zo&euml;"
+            data-role="Research Head &bull; 14th Commander"
+            data-affiliation="Survey Corps (Research &amp; High Command)"
+            data-personality="Eccentric, intensely curious, and humane. Balances scientific obsession with deep empathy and sharp crisis command."
+            data-significance="Pioneered empirical Titan research, oversaw development of the anti-armor Thunder Spears, and succeeded Erwin Smith to steer the Survey Corps into an unfamiliar world."
+            data-bio="Originally haunted by hatred for Titans, Hange discovered an anomaly in their mass and shifted toward relentless scientific inquiry. Through experiments and bravery, Hange uncovered key truths about Titan biology and Wall construction.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/hange-zoe.svg" alt="Hange Zoe archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">RESEARCH</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Research &bull; 14th Commander</p>
+              <h2 class="character-name">Hange Zo&euml;</h2>
+              <p class="character-excerpt">Fearless scholar and commander whose curiosity turned terror of the Titans into actionable science.</p>
+            </div>
+          </button>
+
+          <!-- 7. Reiner Braun -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="special"
+            data-name="Reiner Braun"
+            data-role="Armored Titan Inheritor &bull; Marleyan Warrior"
+            data-affiliation="104th Cadet Corps / Marley Warrior Unit"
+            data-personality="Dependable and protective on the surface, yet deeply fractured by guilt between his duty as a Warrior and the genuine bonds formed as a soldier inside the Walls."
+            data-significance="Breached Wall Maria's inner gate in Year 845, initiating the century's end, and later embodied the tragic cost of inherited hatred on both sides of the sea."
+            data-bio="Raised in Marley's Liberio internment zone, Reiner inherited the Armored Titan and infiltrated Paradis Island as a child soldier. Ranked second in the 104th Cadet Corps, he endured years of inner conflict before revealing his identity atop Wall Rose.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/reiner-braun.svg" alt="Reiner Braun archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">WARRIOR</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Armored Titan Inheritor</p>
+              <h2 class="character-name">Reiner Braun</h2>
+              <p class="character-excerpt">Torn between two homelands, carrying the crushing weight of Wall Maria's fall across every battle.</p>
+            </div>
+          </button>
+
+          <!-- 8. Historia Reiss -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="special"
+            data-name="Historia Reiss"
+            data-role="True Sovereign &bull; Queen of the Walls"
+            data-affiliation="Royal House Reiss / Former Survey Corps"
+            data-personality="Gentle yet fiercely resolute after casting aside her fragile &ldquo;Krista Lenz&rdquo; persona to live proudly under her true name."
+            data-significance="Refused to perpetuate the Founding Titan's cycle of royal subjugation, helped restore legitimate rule inside Wall Sina, and championed care for orphaned frontier youth."
+            data-bio="Born outside the noble seat as an illegitimate child of the Reiss bloodline, Historia joined the 104th Cadet Corps in secret. Following the royal uprising in Year 850, she claimed the throne and became a quiet symbol of renewal.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/historia-reiss.svg" alt="Historia Reiss archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">ROYAL CROWN</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Queen of Paradis</p>
+              <h2 class="character-name">Historia Reiss</h2>
+              <p class="character-excerpt">Cast aside a hidden life to defy her bloodline's burden and claim the crown of the Walls.</p>
+            </div>
+          </button>
+
+          <!-- 9. Jean Kirstein -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="cadet"
+            data-name="Jean Kirstein"
+            data-role="Field Squad Leader &bull; Tactical Realist"
+            data-affiliation="Survey Corps (104th Cadet Corps, 6th Rank)"
+            data-personality="Pragmatic, candid, and painfully honest about fear. His grounded humanity makes him an exceptionally steady leader for ordinary soldiers."
+            data-significance="Abandoned the comfort of the Military Police to join the Survey Corps after Marco's death, repeatedly guiding squads safely through chaos in Trost, Stohess, and Shiganshina."
+            data-bio="Initially motivated solely by earning a comfortable life inside Wall Sina, Jean graduated sixth in the 104th Cadet Corps. Confronted by the cost of cowardice and the loss of his closest friend, he grew into one of the Corps' most dependable officers.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/jean-kirstein.svg" alt="Jean Kirstein archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">SURVEY CORPS</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Squad Leader &bull; 6th Rank</p>
+              <h2 class="character-name">Jean Kirstein</h2>
+              <p class="character-excerpt">A candid realist who traded interior safety for the responsibility of leading others home alive.</p>
+            </div>
+          </button>
+
+          <!-- 10. Sasha Blouse -->
+          <button type="button" class="character-card reveal-on-scroll"
+            data-category="cadet"
+            data-name="Sasha Blouse"
+            data-role="Sharpshooter &bull; Wilderness Tracker"
+            data-affiliation="Survey Corps (104th Cadet Corps, 9th Rank)"
+            data-personality="Warm-hearted, instinctive, and disarmingly lighthearted &mdash; known for her love of food yet fiercely brave when protecting the defenseless."
+            data-significance="Brought unmatched marksmanship and forest instincts to the Survey Corps, famously saving a young girl from a Titan using only a hunter's bow and unwavering nerve."
+            data-bio="Raised as a hunter in the rural woods of Dauper inside Wall Rose, Sasha entered the 104th Cadet Corps to secure her future as changing times threatened traditional forest life. Her instincts and loyalty endeared her deeply to her comrades.">
+            <div class="character-portrait-wrap">
+              <img src="images/characters/sasha-blouse.svg" alt="Sasha Blouse archival monogram portrait placeholder" class="character-portrait-img" loading="lazy" />
+              <span class="character-regiment-pill">SURVEY CORPS</span>
+              <div class="character-portrait-overlay" aria-hidden="true">
+                <span class="character-overlay-cta">OPEN DOSSIER &rarr;</span>
+              </div>
+            </div>
+            <div class="character-card-body">
+              <p class="character-role">Sharpshooter &bull; 9th Rank</p>
+              <h2 class="character-name">Sasha Blouse</h2>
+              <p class="character-excerpt">Hunter from Dauper whose warmth, precision, and quiet bravery steadied her comrades in dark hours.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-archive-band">
+      <div class="container">
+        <p class="section-eyebrow">CONTINUE THE INVESTIGATION</p>
+        <h2 class="next-archive-title">EXPLORE RELATED VOLUMES</h2>
+        <div class="next-archive-actions">
+          <a href="military.html" class="btn btn-primary"><span class="btn-label">MILITARY FORCES</span></a>
+          <a href="titans.html" class="btn btn-ghost"><span class="btn-label">TITAN DATABASE</span></a>
+          <a href="archives.html" class="btn btn-ghost"><span class="btn-label">CLASSIFIED ARCHIVES</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- iOS/OxygenOS-Inspired Character Detail Sheet Modal -->
+  <div id="char-modal" class="char-modal" role="dialog" aria-modal="true" aria-labelledby="char-modal-name" hidden>
+    <div class="char-modal-backdrop" data-close-char></div>
+    <article class="char-modal-panel">
+      <button type="button" class="char-modal-close" aria-label="Close Character Dossier" data-close-char>&times;</button>
+      <div class="char-modal-media">
+        <img id="char-modal-img" src="images/characters/eren-yeager.svg" alt="" class="char-modal-img" />
+      </div>
+      <div class="char-modal-body">
+        <p id="char-modal-role" class="section-eyebrow" style="margin-bottom: 0.35rem;">ROLE</p>
+        <h2 id="char-modal-name" class="char-modal-name">Character Name</h2>
+
+        <div class="char-modal-specs">
+          <div>
+            <span class="char-spec-label">Military Affiliation</span>
+            <p id="char-modal-affiliation" class="char-spec-text"></p>
+          </div>
+          <div>
+            <span class="char-spec-label">Personality</span>
+            <p id="char-modal-personality" class="char-spec-text"></p>
+          </div>
+          <div>
+            <span class="char-spec-label">Historical Significance</span>
+            <p id="char-modal-significance" class="char-spec-text"></p>
+          </div>
+          <div>
+            <span class="char-spec-label">Biography</span>
+            <p id="char-modal-bio" class="char-spec-text"></p>
+          </div>
+        </div>
+
+        <nav class="char-modal-nav" aria-label="Browse Characters">
+          <button id="char-prev-btn" type="button" class="btn btn-ghost" style="padding: 0.6rem 1.2rem;"><span class="btn-label">&larr; PREV</span></button>
+          <button id="char-next-btn" type="button" class="btn btn-primary" style="padding: 0.6rem 1.2rem;"><span class="btn-label">NEXT &rarr;</span></button>
+        </nav>
+      </div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/insignias/wings-of-freedom.svg" alt="" width="28" height="33" class="footer-emblem" />
+        <div>
+          <p class="footer-title">BEYOND THE WALLS</p>
+          <p class="footer-tagline">&ldquo;Humanity&rsquo;s Freedom Begins Where Fear Ends.&rdquo;</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">HOME</a>
+        <a href="history.html">HISTORY</a>
+        <a href="walls.html">WALLS</a>
+        <a href="titans.html">TITANS</a>
+        <a href="characters.html">CHARACTERS</a>
+        <a href="military.html">MILITARY</a>
+        <a href="archives.html">ARCHIVES</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>WEB 1.0 STATIC ARCHIVE &bull; PHASE IV PERSONNEL DOSSIERS</p>
+        <p>A fictional tribute inspired by Attack on Titan (Shingeki no Kyojin).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/archives.js?v=4" defer></script>
+</body>
+</html>
